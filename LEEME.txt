@@ -1,0 +1,46 @@
+AROMA IMPERIAL PERFUMERÍA — CATÁLOGO WEB
+==========================================
+
+Contenido
+---------
+- index.html: página principal del catálogo.
+- styles.css: diseño adaptable para móvil y escritorio.
+- script.js: referencias, búsqueda, carrito, precios y envío del pedido por WhatsApp.
+- assets/logo-aroma-imperial.png: logo extraído del catálogo original.
+- assets/productos/: fichas visuales extraídas del PDF original cuando estaban disponibles.
+
+Cómo probar
+-----------
+1. Descomprime el archivo ZIP.
+2. Abre index.html en un navegador moderno.
+3. Prueba el buscador, las presentaciones 30 ml y 50 ml, cantidades, carrito y botón de confirmación por WhatsApp.
+4. Para publicar, sube el contenido de esta carpeta a la raíz del repositorio de GitHub Pages.
+
+Precios configurados
+--------------------
+30 ml:
+1 = $25.000; 2 = $50.000; 3 = $60.000; desde 4 unidades, $20.000 por unidad.
+
+50 ml:
+1 = $40.000; 2 = $70.000; 3 = $100.000; 4 = $130.000; 5 = $160.000; 6 = $190.000; desde la séptima, sumar $30.000 por unidad.
+
+Si se combinan tamaños, el cálculo se hace por separado para 30 ml y 50 ml.
+
+Contacto y pagos
+----------------
+WhatsApp: 312 627 2909
+Nequi: 314 252 9926
+Llave Bre-B: 0092810093
+Métodos: Nequi, Bre-B y efectivo. Los pedidos se confirman manualmente por WhatsApp.
+
+IMPORTANTE SOBRE EL QR
+----------------------
+No se insertó un QR de pago porque las imágenes gráficas disponibles en los archivos recuperados no permitieron decodificar un código escaneable. No se debe usar una imagen decorativa como QR de pago. Para incorporarlo, reemplaza o agrega el archivo del QR original descargado desde Nequi/Bre-B, comprobando que se pueda escanear con otro teléfono.
+
+INFORMACIÓN DEL CATÁLOGO
+------------------------
+Se extrajeron las fichas visuales disponibles del PDF original. Cuando no había información olfativa fiable o la casa/versión no estaba confirmada, el sitio lo indica como pendiente de verificación en lugar de inventar datos. Algunas fichas requieren revisión editorial antes de publicación comercial definitiva.
+
+La relación entre referencias y perfumes originales se usó solo para detectar referencias faltantes. El sitio no muestra equivalencias, inspiración ni relaciones entre productos.
+
+No se muestran existencias ni contador de referencias.

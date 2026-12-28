@@ -1,35 +1,70 @@
 <!doctype html>
 <html lang="es">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#111111">
-<meta name="description" content="Catálogo digital de Aroma Imperial Perfumería. Fragancias que hablan por ti.">
-<title>Aroma Imperial | Catálogo digital</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#090909">
+<meta name="description" content="AROMA IMPERIAL PERFUMERÍA. Fragancias que hablan por ti. Explora el catálogo y arma tu pedido.">
+<title>AROMA IMPERIAL | Perfumería</title>
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<header class="topbar">
-  <a class="brand" href="#"><span class="crown">♛</span><span>AROMA <b>IMPERIAL</b><small>PERFUMERÍA · TURBO, COLOMBIA</small></span></a>
-  <button id="cart-open" class="cart-head" aria-label="Abrir carrito">🛒 <span>Mi pedido</span> <b id="cart-count">0</b></button>
-</header>
-<section class="hero">
-  <div class="hero-inner"><p class="eyebrow">AROMA IMPERIAL PERFUMERÍA</p><h1>Fragancias que<br><em>hablan por ti.</em></h1>
-  <p>Encuentra una fragancia que represente tu estilo y personalidad.</p>
-  <a class="gold-btn" href="#catalogo">EXPLORAR CATÁLOGO</a></div>
-</section>
-<main id="catalogo" class="wrap">
-  <div class="section-head"><div><p class="eyebrow">NUESTRA COLECCIÓN</p><h2>Encuentra tu próxima fragancia</h2></div><span id="result-count" class="muted"></span></div>
-  <label class="search"><span>⌕</span><input id="search" type="search" placeholder="Buscar perfume por nombre..."></label>
-  <div class="filters" id="filters">
-    <button class="filter active" data-filter="Todos">Todos</button>
-    <button class="filter" data-filter="Hombre">Hombre</button>
-    <button class="filter" data-filter="Mujer">Mujer</button>
-    <button class="filter" data-filter="Unisex">Unisex</button>
+<header class="hero">
+  <div class="hero-inner">
+    <img class="logo" src="assets/logo-aroma-imperial.png" alt="AROMA IMPERIAL PERFUMERÍA">
+    <div class="brand-copy">
+      <p class="eyebrow">PERFUMERÍA</p>
+      <h1>AROMA IMPERIAL</h1>
+      <p class="slogan">Fragancias que hablan por ti</p>
+    </div>
+    <a class="outline-btn" href="https://wa.me/573126272909" target="_blank" rel="noopener">Asesoría por WhatsApp</a>
   </div>
-  <div id="products" class="products"></div>
+</header>
+
+<main>
+<section class="intro">
+ <p class="kicker">CATÁLOGO</p>
+ <h2>Encuentra tu próxima fragancia</h2>
+ <p>Explora el catálogo, elige tu presentación y agrega tus favoritos al carrito.</p>
+ <div class="search-wrap"><span>⌕</span><input id="search" type="search" placeholder="Buscar perfume o casa comercial..." aria-label="Buscar perfume"></div>
+</section>
+
+<section class="catalog">
+ <div id="products" class="products"></div>
+ <p id="empty-search" class="empty" hidden>No encontramos fragancias con esa búsqueda.</p>
+</section>
+
+<section class="cart-section" id="carrito">
+ <div class="section-heading"><div><p class="kicker">TU PEDIDO</p><h2>Carrito <span class="cart-pill" id="cart-count">0</span></h2></div></div>
+ <div id="cart-items" class="cart-items"><p class="muted">Tu carrito está vacío.</p></div>
+ <div class="totals">
+  <div><span>Subtotal 30 ml</span><strong id="sub30">$0</strong></div>
+  <div><span>Subtotal 50 ml</span><strong id="sub50">$0</strong></div>
+  <div class="grand"><span>Total del pedido</span><strong id="total">$0</strong></div>
+ </div>
+ <button class="gold-btn checkout" onclick="sendOrder()">Confirmar pedido por WhatsApp</button>
+ <p class="fine">El pedido se confirma manualmente por WhatsApp. La disponibilidad, el envío y los datos finales se validan antes del pago.</p>
+</section>
+
+<section class="payments">
+ <p class="kicker">FORMAS DE PAGO</p>
+ <h2>Paga de manera sencilla</h2>
+ <div class="payment-grid">
+  <div class="payment-card"><span class="payment-mark">N</span><h3>Nequi</h3><p>Transfiere al número de Nequi Negocios:</p><strong>314 252 9926</strong><button class="copy-btn" onclick="copyText('3142529926')">Copiar número</button></div>
+  <div class="payment-card"><span class="payment-mark">↗</span><h3>Llave Bre-B</h3><p>Usa esta llave desde la app de tu banco:</p><strong>0092810093</strong><button class="copy-btn" onclick="copyText('0092810093')">Copiar llave</button></div>
+  <div class="payment-card"><span class="payment-mark">$</span><h3>Efectivo</h3><p>Disponible para compras coordinadas directamente con nuestro equipo.</p></div>
+ </div>
+ <p class="qr-note">El QR de pago no se incluye en esta versión porque las imágenes disponibles no permiten validar un código escaneable. Se puede incorporar cuando se comparta el QR original descargado desde Nequi/Bre-B.</p>
+</section>
 </main>
-<section class="help wrap"><div><p class="eyebrow">¿NECESITAS ASESORÍA?</p><h2>Te ayudamos a elegir.</h2><p>Cuéntanos qué tipo de fragancia buscas y te recomendamos opciones.</p></div><a class="gold-btn" href="https://wa.me/573126272909?text=Hola%2C%20quiero%20asesor%C3%ADa%20para%20elegir%20una%20fragancia." target="_blank" rel="noopener">HABLAR POR WHATSAPP</a></section>
-<footer><b>AROMA IMPERIAL PERFUMERÍA</b><p>Fragancias que hablan por ti.</p><small>Turbo, Colombia · WhatsApp 312 627 2909</small></footer>
-<div id="cart-drawer" class="drawer" aria-hidden="true"><div class="drawer-panel"><div class="drawer-title"><h2>Mi pedido</h2><button id="cart-close" class="x">✕</button></div><p class="muted">Revisa tus fragancias y cantidades. El precio y la disponibilidad se confirman por WhatsApp.</p><div id="cart-items"></div><div class="cart-actions"><button id="clear-cart" class="outline">Vaciar pedido</button><button id="send-order" class="gold-btn full">Enviar pedido por WhatsApp</button></div></div></div>
+
+<footer>
+ <div class="footer-brand">♛ AROMA IMPERIAL</div>
+ <p>Fragancias que hablan por ti</p>
+ <a href="https://wa.me/573126272909" target="_blank" rel="noopener">WhatsApp 312 627 2909</a>
+ <small>© <span id="year"></span> AROMA IMPERIAL PERFUMERÍA</small>
+</footer>
 <script src="script.js"></script>
-</body></html>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>
