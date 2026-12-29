@@ -1,35 +1,9 @@
-<!doctype html>
-<html lang="es">
-<head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#111111">
-<meta name="description" content="Catálogo digital de Aroma Imperial Perfumería. Fragancias que hablan por ti.">
-<title>Aroma Imperial | Catálogo digital</title>
-<link rel="stylesheet" href="styles.css">
-</head>
-<body>
-<header class="topbar">
-  <a class="brand" href="#"><span class="crown">♛</span><span>AROMA <b>IMPERIAL</b><small>PERFUMERÍA · TURBO, COLOMBIA</small></span></a>
-  <button id="cart-open" class="cart-head" aria-label="Abrir carrito">🛒 <span>Mi pedido</span> <b id="cart-count">0</b></button>
-</header>
-<section class="hero">
-  <div class="hero-inner"><p class="eyebrow">AROMA IMPERIAL PERFUMERÍA</p><h1>Fragancias que<br><em>hablan por ti.</em></h1>
-  <p>Encuentra una fragancia que represente tu estilo y personalidad.</p>
-  <a class="gold-btn" href="#catalogo">EXPLORAR CATÁLOGO</a></div>
-</section>
-<main id="catalogo" class="wrap">
-  <div class="section-head"><div><p class="eyebrow">NUESTRA COLECCIÓN</p><h2>Encuentra tu próxima fragancia</h2></div></div>
-  <label class="search"><span>⌕</span><input id="search" type="search" placeholder="Buscar perfume por nombre..."></label>
-  <div class="filters" id="filters">
-    <button class="filter active" data-filter="Todos">Todos</button>
-    <button class="filter" data-filter="Hombre">Hombre</button>
-    <button class="filter" data-filter="Mujer">Mujer</button>
-    <button class="filter" data-filter="Unisex">Unisex</button>
-  </div>
-  <div id="products" class="products"></div>
-</main>
-<section class="help wrap"><div><p class="eyebrow">¿NECESITAS ASESORÍA?</p><h2>Te ayudamos a elegir.</h2><p>Cuéntanos qué tipo de fragancia buscas y te recomendamos opciones.</p></div><a class="gold-btn" href="https://wa.me/573126272909?text=Hola%2C%20quiero%20asesor%C3%ADa%20para%20elegir%20una%20fragancia." target="_blank" rel="noopener">HABLAR POR WHATSAPP</a></section>
-<footer><b>AROMA IMPERIAL PERFUMERÍA</b><p>Fragancias que hablan por ti.</p><small>Turbo, Colombia · WhatsApp 312 627 2909</small></footer>
-<div id="cart-drawer" class="drawer" aria-hidden="true"><div class="drawer-panel"><div class="drawer-title"><h2>Mi pedido</h2><button id="cart-close" class="x">✕</button></div><p class="muted">Revisa presentaciones, cantidades y promociones. El pedido se confirma por WhatsApp.</p><div id="cart-items"></div><div id="cart-summary" class="cart-summary"></div><div class="cart-actions"><button id="clear-cart" class="outline">Vaciar pedido</button><button id="send-order" class="gold-btn full">Enviar pedido por WhatsApp</button></div></div></div>
-<script src="script.js"></script>
-</body></html>
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0c0c0d"><meta name="description" content="Catálogo de fragancias Aroma Imperial Perfumería. Fragancias que hablan por ti."><title>AROMA IMPERIAL | Catálogo de fragancias</title><link rel="stylesheet" href="styles.css"></head><body>
+<header class="topbar"><a class="brand" href="#inicio"><span class="crown">♛</span><span>AROMA <b>IMPERIAL</b><small>PERFUMERÍA</small></span></a><div class="head-actions"><a class="wa-head" href="https://wa.me/573126272909" target="_blank" rel="noopener">Asesoría ↗</a><button class="cart-trigger" id="openCart" aria-label="Abrir carrito">🛍 <span>Mi pedido</span><b id="cartCount">0</b><strong id="headTotal">$0</strong></button></div></header>
+<main id="inicio"><section class="hero"><div class="hero-copy"><p class="eyebrow">TURBO · COLOMBIA</p><h1>Fragancias que<br><em>hablan por ti.</em></h1><p>Encuentra aromas que conectan con tu estilo, tu personalidad y cada momento especial.</p><a class="gold-button" href="#catalogo">EXPLORAR FRAGANCIAS →</a></div><div class="hero-mark"><span>AI</span><i>AROMA IMPERIAL</i></div></section>
+<section class="intro" id="catalogo"><p class="eyebrow">NUESTRO CATÁLOGO</p><h2>Tu próxima fragancia<br>está aquí.</h2><p>Elige tus referencias, selecciona el tamaño y arma tu pedido.</p><div class="price-note"><b>50 ml · $40.000</b><span> | </span><b>30 ml · $25.000</b></div></section>
+<section class="catalog"><div class="tools"><label class="search"><span>⌕</span><input id="search" type="search" placeholder="Buscar perfume, marca o aroma…" aria-label="Buscar perfumes"></label><div class="filters" role="group" aria-label="Filtrar por categoría"><button class="filter active" data-filter="Todos">Todos</button><button class="filter" data-filter="Hombre">Hombre</button><button class="filter" data-filter="Mujer">Mujer</button><button class="filter" data-filter="Unisex">Unisex</button></div></div><p class="results-note" id="resultsNote"></p><div class="product-grid" id="products"></div><p class="empty" id="empty" hidden>No encontramos esa fragancia. Escríbenos y te ayudamos a encontrarla.</p></section>
+<section class="advice"><p class="eyebrow">¿NO SABES CUÁL ELEGIR?</p><h2>Déjate asesorar.</h2><p>Cuéntanos qué tipo de aroma te gusta y para qué ocasión lo buscas.</p><a class="gold-button" href="https://wa.me/573126272909?text=Hola%2C%20quiero%20asesor%C3%ADa%20para%20elegir%20una%20fragancia." target="_blank" rel="noopener">RECIBIR ASESORÍA POR WHATSAPP ↗</a></section></main>
+<footer><div class="brand footer-brand"><span class="crown">♛</span><span>AROMA <b>IMPERIAL</b><small>PERFUMERÍA</small></span></div><p>Fragancias que hablan por ti.</p><p>Turbo, Antioquia · Colombia</p><a href="https://wa.me/573126272909" target="_blank" rel="noopener">WhatsApp 312 627 2909</a><p class="pay">Medios de pago: Nequi · Bre-B · Efectivo<br>Nequi: 314 252 9926 · Llave Bre-B: 0092810093</p><small>© <span id="year"></span> Aroma Imperial Perfumería</small></footer>
+<div class="cart-backdrop" id="backdrop" hidden></div><aside class="cart-panel" id="cartPanel" aria-label="Mi pedido" aria-hidden="true"><div class="cart-head"><div><p class="eyebrow">AROMA IMPERIAL</p><h2>Tu pedido</h2></div><button class="close-cart" id="closeCart" aria-label="Cerrar carrito">×</button></div><div id="cartItems" class="cart-items"></div><div class="cart-summary"><div class="sumline"><span>Subtotal individual</span><b id="regularTotal">$0</b></div><div class="sumline savings"><span>Tu ahorro en combos</span><b id="savingsTotal">$0</b></div><div class="sumline total"><span>Total del pedido</span><b id="cartTotal">$0</b></div><p class="combo-hint" id="comboHint">Los combos se calculan por tamaño: 2×50 ml $70.000 · 3×50 ml $90.000; 2×30 ml $50.000 · 3×30 ml $60.000.</p><button class="checkout" id="checkout">CONFIRMAR PEDIDO POR WHATSAPP ↗</button><p class="cart-footnote">El pedido se confirma por WhatsApp. No se realiza ningún cobro en esta página.</p></div></aside>
+<script src="script.js"></script></body></html>

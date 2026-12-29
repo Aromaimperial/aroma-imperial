@@ -1,18 +1,45 @@
-AROMA IMPERIAL PERFUMERÍA — CATÁLOGO WEB V3 CORREGIDO
+AROMA IMPERIAL PERFUMERÍA — CATÁLOGO WEB
 
-Base recuperada: aroma-imperial-catalogo-v2-corregido.zip (versión anterior).
-Se conservaron las referencias recuperables, eliminando duplicados y referencias descartadas indicadas por el negocio.
-
-Incluye:
+Contenido:
 - index.html: página del catálogo.
-- styles.css: diseño negro y dorado, adaptable y cuadrícula de dos columnas en móvil.
-- script.js: búsqueda, filtros, selector 50 ml/30 ml, carrito por presentación, cantidades, promociones y pedido por WhatsApp.
+- styles.css: diseño responsive negro y dorado; cuadrícula de dos columnas en teléfonos.
+- script.js: referencias, filtros, selector de tamaño, carrito y cálculo de combos.
+- assets/: imágenes recortadas de las fichas del PDF original y logo.
 
-Precios mostrados: 50 ml $40.000; 30 ml $25.000.
-Promociones automáticas: 50 ml, 2 por $70.000 y 3 por $90.000; 30 ml, 3 por $60.000. Para otras cantidades se aplica el precio unitario.
+Precios visibles:
+- 50 ml: $40.000.
+- 30 ml: $25.000.
 
-WhatsApp: 312 627 2909. El pedido se confirma por WhatsApp; no hay pasarela de pago integrada.
+Combos calculados por tamaño:
+- 50 ml: 2 por $70.000; 3 por $90.000.
+- 30 ml: 2 por $50.000; 3 por $60.000.
+Para cantidades superiores a tres, se aplica el precio individual por unidad adicional. Los combos se calculan por separado para cada tamaño; los pedidos mixtos suman ambos grupos.
 
-IMPORTANTE SOBRE IMÁGENES Y DATOS: el ZIP recuperado no contenía fotografías reales de los perfumes. Por eso se conserva un marcador visual AI y no se asignan fotografías de productos de forma incorrecta. Varias fichas tienen notas/familias por completar; no se inventaron datos olfativos.
+Carrito:
+- Acceso permanente en la barra superior.
+- Cantidad y total actualizados al agregar o editar referencias.
+- Ahorro frente al precio individual al aplicar combos.
+- El pedido se envía a WhatsApp 312 627 2909 para confirmación manual. Esta página no cobra ni procesa pagos.
 
-Para publicar: reemplaza los archivos del repositorio GitHub aroma-imperial con estos tres archivos y espera la actualización de GitHub Pages.
+Pagos informativos:
+Nequi 314 252 9926; llave Bre-B 0092810093; efectivo.
+
+IMPORTANTE — REVISIÓN EDITORIAL:
+- El catálogo incluye las referencias extraídas del PDF y referencias adicionales aprobadas durante la conversación.
+- Los datos olfativos se dejan como “Por verificar” cuando no se dispone de información confirmada; no se inventan notas.
+- Algunos nombres/versión deben confirmarse antes de publicar definitivamente: Marshmallow, Perfect, Scandal, Guerlain Supreme, Berry On Top, Maravilla Prestige, Siniyak y la marca/versión exacta de algunos registros.
+- “Al Qiam Gold” se incluyó como referencia a verificar, tomando como base la pronunciación “Alkian Gold” del ejemplo del usuario.
+- Las imágenes se incorporaron únicamente cuando se identificó una ficha correspondiente en el PDF; las demás referencias muestran un marcador AI neutro.
+- Se agregaron como referencias independientes Stallion 53 (Emper) y Liquid Brun (French Avenue), que faltaban en esta versión.
+- Revisión interna de relaciones que motivaron referencias complementarias: Santal 33 / Stallion 53; Althaïr / Liquid Brun; Hawas Tropical / Le Beau Paradise Garden; Club de Nuit Intense Man / Creed Aventus; Fakhar Black / Y Eau de Parfum; Yara Tous / Fame; Khamrah / Angels’ Share (afinidad de estilo, no identidad exacta); Asad Bourbon / The Most Wanted Parfum (similitud); His Confession / Gentleman Eau de Parfum; Her Confession / Blanche Bête; Ombre Nomade / Al Qiam Gold (nombre transcrito por confirmar).
+- Estas relaciones son únicamente una guía editorial interna: no se muestran públicamente ni implican que las composiciones sean idénticas.
+- Las fotos extraídas del PDF corresponden a fichas de referencia; verificar visualmente el recorte de cada foto antes de la publicación final.
+
+Publicación:
+Subir index.html, styles.css, script.js y la carpeta assets al repositorio de GitHub Pages. Mantener la estructura de carpetas.
+
+
+AUDITORÍA DE CONTRAPARTES — 29/12/2026
+Se incorporaron como referencias independientes, sin publicar equivalencias en la web: Azzaro Forever Wanted Elixir; Rabanne Invictus, Invictus Aqua e Invictus Platinum; Maison Alhambra Your Touch y Your Touch Intense; Creed Absolu Aventus; Armaf Club de Nuit Woman; Lattafa Asad; Al Haramain Amber Oud Tobacco Edition y Amber Oud Rouge; Maison Alhambra Tobacco Touch; Lattafa Ana Abiyedh Rouge.
+
+Criterio: se priorizaron equivalencias ampliamente comparadas o declaradas por marcas/fuentes especializadas. No se añadieron coincidencias ambiguas: Creed Silver no se asumió como Silver Mountain Water; Acqua di Giò no se asignó a Profumo; Scandal queda sin versión; nombres incompletos o dudosos continúan “Por verificar”. No se agregó The Kingdom por estar previamente descartado. Las referencias nuevas sin fotografía identificada usan el marcador neutro AI.
