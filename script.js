@@ -1,49 +1,593 @@
-const perfumes = [{"name":"Hawas Fire","category":"Unisex","brand":"Rasasi","family":"Por verificar","image":"assets/hawas-fire.jpg"},{"name":"Ultra Male","category":"Hombre","brand":"","family":"Por verificar","image":""},{"name":"9PM Night Out","category":"Hombre","brand":"","family":"Por verificar","image":""},{"name":"Stronger With You","category":"Hombre","brand":"","family":"Por verificar","image":""},{"name":"Creed Aventus","category":"Hombre","brand":"Creed","family":"Por verificar","image":"assets/creed-aventus.jpg"},{"name":"Art of Universe","category":"Hombre","brand":"","family":"Por verificar","image":"assets/art-of-universe.jpg"},{"name":"Summer Hammer","category":"Unisex","brand":"Lorenzo Pazzaglia","family":"Por verificar","image":""},{"name":"Santal 33","category":"Unisex","brand":"Le Labo","family":"Por verificar","image":"assets/santal-33.jpg"},{"name":"Al Noble Ameer","category":"Hombre","brand":"","family":"Por verificar","image":"assets/al-noble-ameer.jpg"},{"name":"Ombre Nomade","category":"Unisex","brand":"Louis Vuitton","family":"Por verificar","image":"assets/ombre-nomade.jpg"},{"name":"Sublime","category":"Mujer","brand":"Lattafa","family":"Por verificar","image":"assets/sublime.jpg"},{"name":"Amethyst","category":"Mujer","brand":"","family":"Por verificar","image":"assets/amethyst.jpg"},{"name":"Oud Maracujá","category":"Unisex","brand":"Maison Crivelli","family":"Por verificar","image":"assets/oud-maracuja.jpg"},{"name":"Sorbetto Rosso","category":"Mujer","brand":"Escada","family":"Por verificar","image":"assets/sorbetto-rosso.jpg"},{"name":"Yara Candy","category":"Mujer","brand":"Lattafa","family":"Por verificar","image":"assets/yara-candy.jpg"},{"name":"Baccarat Rouge 540","category":"Unisex","brand":"Maison Francis Kurkdjian","family":"Por verificar","image":"assets/baccarat-rouge-540.jpg"},{"name":"Le Male Elixir","category":"Hombre","brand":"Jean Paul Gaultier","family":"Por verificar","image":"assets/le-male-elixir.jpg"},{"name":"Le Beau Le Parfum","category":"Hombre","brand":"Jean Paul Gaultier","family":"Por verificar","image":"assets/le-beau-le-parfum.jpg"},{"name":"Layton","category":"Hombre","brand":"Parfums de Marly","family":"Por verificar","image":"assets/layton.jpg"},{"name":"Sauvage Elixir","category":"Hombre","brand":"","family":"Por verificar","image":"assets/sauvage-elixir.jpg"},{"name":"Pacific Chill","category":"Unisex","brand":"","family":"Por verificar","image":""},{"name":"Atlas","category":"Hombre","brand":"Lattafa","family":"Por verificar","image":""},{"name":"Hawas For Him","category":"Hombre","brand":"Rasasi","family":"Por verificar","image":"assets/hawas-for-him.jpg"},{"name":"Light Blue","category":"Mujer","brand":"Dolce & Gabbana","family":"Por verificar","image":""},{"name":"Bharara King","category":"Hombre","brand":"","family":"Por verificar","image":"assets/bharara-king.jpg"},{"name":"Mayar","category":"Mujer","brand":"Lattafa","family":"Por verificar","image":"assets/mayar.jpg"},{"name":"Imagination","category":"Hombre","brand":"Louis Vuitton","family":"Por verificar","image":"assets/imagination.jpg"},{"name":"Amber Oud Gold Edition","category":"Unisex","brand":"","family":"Por verificar","image":"assets/amber-oud-gold-edition.jpg"},{"name":"Arabians Tonka","category":"Unisex","brand":"Montale","family":"Por verificar","image":"assets/arabians-tonka.jpg"},{"name":"Colombia","category":"Unisex","brand":"","family":"Por verificar","image":""},{"name":"Asad Bourbon","category":"Hombre","brand":"Lattafa","family":"Por verificar","image":"assets/asad-bourbon.jpg"},{"name":"His Confession","category":"Hombre","brand":"Lattafa","family":"Por verificar","image":"assets/his-confession.jpg"},{"name":"Mandarin Sky","category":"Unisex","brand":"","family":"Por verificar","image":""},{"name":"Go Mango","category":"Mujer","brand":"","family":"Por verificar","image":"assets/go-mango.jpg"},{"name":"Sauvage","category":"Hombre","brand":"","family":"Por verificar","image":"assets/sauvage.jpg"},{"name":"Amber Rouge","category":"Unisex","brand":"","family":"Por verificar","image":"assets/amber-rouge.jpg"},{"name":"Club de Nuit Intense Man","category":"Hombre","brand":"Armaf","family":"Por verificar","image":"assets/club-de-nuit-intense-man.jpg"},{"name":"Yum Yum","category":"Mujer","brand":"","family":"Por verificar","image":""},{"name":"Cloud","category":"Mujer","brand":"Ariana Grande","family":"Por verificar","image":""},{"name":"Coco Mademoiselle","category":"Mujer","brand":"Chanel","family":"Por verificar","image":""},{"name":"Althaïr","category":"Hombre","brand":"Parfums de Marly","family":"Por verificar","image":""},{"name":"Harrods Pure Universe","category":"Unisex","brand":"Harrods","family":"Por verificar","image":""},{"name":"Creed Silver","category":"Hombre","brand":"Creed","family":"Por verificar","image":""},{"name":"Tobacco Vanille","category":"Unisex","brand":"Tom Ford","family":"Por verificar","image":""},{"name":"Nautica Voyage","category":"Hombre","brand":"Nautica","family":"Por verificar","image":""},{"name":"212 Men","category":"Hombre","brand":"Carolina Herrera","family":"Por verificar","image":""},{"name":"L’Eau d’Issey Pour Homme","category":"Hombre","brand":"Issey Miyake","family":"Por verificar","image":""},{"name":"Hawas Tropical","category":"Hombre","brand":"Rasasi","family":"Por verificar","image":""},{"name":"Intense Café","category":"Unisex","brand":"Montale","family":"Por verificar","image":""},{"name":"Teriaq Intense","category":"Unisex","brand":"Lattafa","family":"Por verificar","image":""},{"name":"Bianco Latte","category":"Unisex","brand":"Giardini di Toscana","family":"Por verificar","image":""},{"name":"Éclaire","category":"Mujer","brand":"Lattafa","family":"Por verificar","image":""},{"name":"Chocolate Greedy","category":"Unisex","brand":"Montale","family":"Por verificar","image":""},{"name":"Vulcan Feu","category":"Unisex","brand":"French Avenue","family":"Por verificar","image":""},{"name":"Marshmallow","category":"Mujer","brand":"Versión por verificar","family":"Por verificar","image":""},{"name":"La Vie Est Belle","category":"Mujer","brand":"Lancôme","family":"Por verificar","image":""},{"name":"La Bomba","category":"Mujer","brand":"Carolina Herrera","family":"Por verificar","image":""},{"name":"Miss Dior","category":"Mujer","brand":"Dior","family":"Por verificar","image":""},{"name":"Fakhar Black","category":"Hombre","brand":"Lattafa","family":"Por verificar","image":""},{"name":"Roses Musk","category":"Mujer","brand":"Montale","family":"Por verificar","image":""},{"name":"Erba Pura","category":"Unisex","brand":"Xerjoff","family":"Por verificar","image":""},{"name":"Bvlgari Man in Black","category":"Hombre","brand":"Bvlgari","family":"Por verificar","image":""},{"name":"Bvlgari Rain Essence","category":"Unisex","brand":"Bvlgari","family":"Por verificar","image":""},{"name":"Berry On Top","category":"Mujer","brand":"Marca por verificar","family":"Por verificar","image":""},{"name":"Maravilla Prestige","category":"Unisex","brand":"Marca por verificar","family":"Por verificar","image":""},{"name":"Siniyak","category":"Unisex","brand":"Marca por verificar","family":"Por verificar","image":""},{"name":"Perfect","category":"Mujer","brand":"Marca/versión por verificar","family":"Por verificar","image":""},{"name":"9PM Rebel","category":"Hombre","brand":"Afnan","family":"Por verificar","image":""},{"name":"Supremacy Collector’s Edition","category":"Hombre","brand":"Afnan","family":"Por verificar","image":""},{"name":"Stronger With You Intensely","category":"Hombre","brand":"Emporio Armani","family":"Por verificar","image":""},{"name":"Khamrah Qahwa","category":"Unisex","brand":"Lattafa","family":"Por verificar","image":""},{"name":"Mancera Red Tobacco","category":"Unisex","brand":"Mancera","family":"Por verificar","image":""},{"name":"Le Male Le Parfum","category":"Hombre","brand":"Jean Paul Gaultier","family":"Por verificar","image":""},{"name":"Scandal","category":"Unisex","brand":"Jean Paul Gaultier · versión por verificar","family":"Por verificar","image":""},{"name":"Guerlain Supreme","category":"Unisex","brand":"Guerlain · versión por verificar","family":"Por verificar","image":""},{"name":"Yara Tous","category":"Mujer","brand":"Lattafa","family":"Por verificar","image":""},{"name":"Burberry Her","category":"Mujer","brand":"Burberry","family":"Por verificar","image":""},{"name":"Black Sea","category":"Unisex","brand":"Lorenzo Pazzaglia","family":"Por verificar","image":""},{"name":"Alexandria II","category":"Unisex","brand":"Xerjoff","family":"Por verificar","image":""},{"name":"Naxos","category":"Unisex","brand":"Xerjoff","family":"Por verificar","image":""},{"name":"Honor & Glory","category":"Unisex","brand":"Lattafa","family":"Por verificar","image":""},{"name":"Supremacy Not Only Intense","category":"Hombre","brand":"Afnan","family":"Por verificar","image":""},{"name":"Club de Nuit Untold","category":"Unisex","brand":"Armaf","family":"Por verificar","image":""},{"name":"Hawas Ice","category":"Hombre","brand":"Rasasi","family":"Por verificar","image":""},{"name":"Her Confession","category":"Mujer","brand":"Lattafa","family":"Por verificar","image":""},{"name":"Angel","category":"Mujer","brand":"Mugler","family":"Por verificar","image":""},{"name":"L’Immensité","category":"Hombre","brand":"Louis Vuitton","family":"Por verificar","image":""},{"name":"Acqua di Giò","category":"Hombre","brand":"Giorgio Armani","family":"Por verificar","image":""},{"name":"Odyssey Aqua","category":"Hombre","brand":"Afnan","family":"Por verificar","image":"assets/odyssey-aqua.jpg"},{"name":"Al Qiam Gold","category":"Unisex","brand":"Lattafa","family":"Por verificar","image":""},{"name":"Paradise Garden","category":"Hombre","brand":"Jean Paul Gaultier","family":"Por verificar","image":""},{"name":"Y Eau de Parfum","category":"Hombre","brand":"Yves Saint Laurent","family":"Por verificar","image":""},{"name":"Fame","category":"Mujer","brand":"Rabanne","family":"Por verificar","image":""},{"name":"Angels’ Share","category":"Unisex","brand":"Kilian Paris","family":"Por verificar","image":""},{"name":"The Most Wanted Parfum","category":"Hombre","brand":"Azzaro","family":"Por verificar","image":""},{"name":"Gentleman Eau de Parfum","category":"Hombre","brand":"Givenchy","family":"Por verificar","image":""},{"name":"Blanche Bête","category":"Unisex","brand":"Liquides Imaginaires","family":"Por verificar","image":""},{"name":"Stallion 53","category":"Unisex","brand":"Emper","family":"Por verificar","image":""},{"name":"Liquid Brun","category":"Hombre","brand":"French Avenue","family":"Por verificar","image":""},{"name":"Azzaro Forever Wanted Elixir","category":"Hombre","brand":"Azzaro","family":"Por verificar","image":""},{"name":"Invictus","category":"Hombre","brand":"Rabanne","family":"Por verificar","image":""},{"name":"Invictus Aqua","category":"Hombre","brand":"Rabanne","family":"Por verificar","image":""},{"name":"Invictus Platinum","category":"Hombre","brand":"Rabanne","family":"Por verificar","image":""},{"name":"Your Touch","category":"Hombre","brand":"Maison Alhambra","family":"Por verificar","image":""},{"name":"Your Touch Intense","category":"Hombre","brand":"Maison Alhambra","family":"Por verificar","image":""},{"name":"Creed Absolu Aventus","category":"Hombre","brand":"Creed","family":"Por verificar","image":""},{"name":"Club de Nuit Woman","category":"Mujer","brand":"Armaf","family":"Por verificar","image":""},{"name":"Asad","category":"Hombre","brand":"Lattafa","family":"Por verificar","image":""},{"name":"Amber Oud Tobacco Edition","category":"Unisex","brand":"Al Haramain","family":"Por verificar","image":""},{"name":"Tobacco Touch","category":"Unisex","brand":"Maison Alhambra","family":"Por verificar","image":""},{"name":"Amber Oud Rouge","category":"Unisex","brand":"Al Haramain","family":"Por verificar","image":""},{"name":"Ana Abiyedh Rouge","category":"Unisex","brand":"Lattafa","family":"Por verificar","image":""}];
-const extras=[
-{name:"Givenchy Blue Label",category:"Hombre",brand:"Givenchy",family:"Cítrico amaderado",image:""},
-{name:"212",category:"Mujer",brand:"Carolina Herrera",family:"Floral almizclado",image:""},
-{name:"Red",category:"Hombre",brand:"Lacoste",family:"Amaderado verde",image:""},
-{name:"Amber Oud Dubai Night",category:"Hombre",brand:"Al Haramain",family:"Ámbar oud rosas",image:""},
-{name:"Sceptre Malachite",category:"Unisex",brand:"Maison Alhambra",family:"Verde fresco cálido",image:""},
-{name:"Musamam White Intense",category:"Unisex",brand:"Lattafa",family:"Floral almizclado",image:""},
-{name:"Marshmallow Blush",category:"Unisex",brand:"Paris Corner",family:"Dulce afrutado almizcle",image:""},
-{name:"Valentino Uomo Born In Roma Intense",category:"Hombre",brand:"Valentino",family:"Vainilla amaderado",image:""},
-{name:"Afeef",category:"Unisex",brand:"Lattafa",family:"Floral dulce",image:""},
-{name:"Nebras",category:"Unisex",brand:"Lattafa",family:"Vainilla cacao",image:""},
-{name:"212 VIP Men",category:"Hombre",brand:"Carolina Herrera",family:"Amaderado especiado",image:""},
-{name:"Nitro Red",category:"Hombre",brand:"Dumont",family:"Afrutado dulce",image:""},
-{name:"Bleu de Chanel",category:"Hombre",brand:"Chanel",family:"Cítrico amaderado",image:""},
-{name:"Eros",category:"Hombre",brand:"Versace",family:"Menta vainilla",image:""},
-{name:"Khamrah Dukhan",category:"Unisex",brand:"Lattafa",family:"Especiado dulce",image:""},
-{name:"Il Orgasme",category:"Unisex",brand:"Maison Alhambra",family:"Dulce vainilla",image:""},
-{name:"Odyssey Mandarin Sky Elixir",category:"Hombre",brand:"Armaf",family:"Cítrico dulce",image:""},
-{name:"Thank U Next",category:"Mujer",brand:"Ariana Grande",family:"Dulce afrutado",image:""},
-{name:"Scandal Pour Homme",category:"Hombre",brand:"Jean Paul Gaultier",family:"Caramelo amaderado",image:""},
-{name:"Black XS",category:"Hombre",brand:"Rabanne",family:"Especiado dulce",image:""},
-{name:"1 Million",category:"Hombre",brand:"Rabanne",family:"Canela cuero",image:""},
-{name:"1 Million Lucky",category:"Hombre",brand:"Rabanne",family:"Avellana dulce",image:""},
-{name:"Odyssey Marshmallow",category:"Unisex",brand:"Armaf",family:"Dulce marshmallow",image:""},
-{name:"Torino23",category:"Unisex",brand:"Xerjoff",family:"Cítrico floral",image:""},
-{name:"Jean Lowe Vibe",category:"Hombre",brand:"Maison Alhambra",family:"Cítrico amaderado",image:""}
+const PRODUCTS = [
+  {
+    "name": "Mandarin Sky",
+    "category": "Hombre",
+    "family": "Por completar",
+    "notes": "Consulta sus características y disponibilidad por WhatsApp."
+  },
+  {
+    "name": "Go Mango",
+    "category": "Unisex",
+    "family": "Por completar",
+    "notes": "Consulta sus características y disponibilidad por WhatsApp."
+  },
+  {
+    "name": "Orientica Amber Rouge",
+    "category": "Unisex",
+    "family": "Por completar",
+    "notes": "Consulta sus características y disponibilidad por WhatsApp."
+  },
+  {
+    "name": "Sauvage Dior",
+    "category": "Hombre",
+    "family": "Por completar",
+    "notes": "Consulta sus características y disponibilidad por WhatsApp."
+  },
+  {
+    "name": "Santal 33",
+    "category": "Unisex",
+    "family": "Por completar",
+    "notes": "Consulta sus características y disponibilidad por WhatsApp."
+  },
+  {
+    "name": "Creed Aventus",
+    "category": "Hombre",
+    "family": "Por completar",
+    "notes": "Consulta sus características y disponibilidad por WhatsApp."
+  },
+  {
+    "name": "Summer Hammer",
+    "category": "Unisex",
+    "family": "Por completar",
+    "notes": "Consulta sus características y disponibilidad por WhatsApp."
+  },
+  {
+    "name": "Art of Universe",
+    "category": "Unisex",
+    "family": "Por completar",
+    "notes": "Consulta sus características y disponibilidad por WhatsApp."
+  },
+  {
+    "name": "Club de Nuit Intense Man",
+    "category": "Hombre",
+    "family": "Por completar",
+    "notes": "Consulta sus características y disponibilidad por WhatsApp."
+  },
+  {
+    "name": "Yum Yum",
+    "category": "Mujer",
+    "family": "Por completar",
+    "notes": "Consulta sus características y disponibilidad por WhatsApp."
+  },
+  {
+    "name": "Colombia",
+    "category": "Unisex",
+    "family": "Por completar",
+    "notes": "Consulta sus características y disponibilidad por WhatsApp."
+  },
+  {
+    "name": "Arabians Tonka",
+    "category": "Unisex",
+    "family": "Por completar",
+    "notes": "Consulta sus características y disponibilidad por WhatsApp."
+  },
+  {
+    "name": "His Confession",
+    "category": "Hombre",
+    "family": "Por completar",
+    "notes": "Consulta sus características y disponibilidad por WhatsApp."
+  },
+  {
+    "name": "Asad Bourbon",
+    "category": "Hombre",
+    "family": "Por completar",
+    "notes": "Consulta sus características y disponibilidad por WhatsApp."
+  },
+  {
+    "name": "Al Haramain Amber Oud Gold Edition",
+    "category": "Unisex",
+    "family": "Por completar",
+    "notes": "Consulta sus características y disponibilidad por WhatsApp."
+  },
+  {
+    "name": "Imagination",
+    "category": "Hombre",
+    "family": "Por completar",
+    "notes": "Consulta sus características y disponibilidad por WhatsApp."
+  },
+  {
+    "name": "Mayar",
+    "category": "Mujer",
+    "family": "Por completar",
+    "notes": "Consulta sus características y disponibilidad por WhatsApp."
+  },
+  {
+    "name": "Bharara King",
+    "category": "Hombre",
+    "family": "Por completar",
+    "notes": "Consulta sus características y disponibilidad por WhatsApp."
+  },
+  {
+    "name": "Atlas",
+    "category": "Hombre",
+    "family": "Por completar",
+    "notes": "Consulta sus características y disponibilidad por WhatsApp."
+  },
+  {
+    "name": "Pacific Chill",
+    "category": "Unisex",
+    "family": "Por completar",
+    "notes": "Consulta sus características y disponibilidad por WhatsApp."
+  },
+  {
+    "name": "Light Blue",
+    "category": "Mujer",
+    "family": "Por completar",
+    "notes": "Consulta sus características y disponibilidad por WhatsApp."
+  },
+  {
+    "name": "Hawas For Him",
+    "category": "Hombre",
+    "family": "Por completar",
+    "notes": "Consulta sus características y disponibilidad por WhatsApp."
+  },
+  {
+    "name": "9PM Night Out",
+    "category": "Hombre",
+    "family": "Por completar",
+    "notes": "Consulta sus características y disponibilidad por WhatsApp."
+  },
+  {
+    "name": "Hawas Fire",
+    "category": "Unisex",
+    "family": "Por completar",
+    "notes": "Consulta sus características y disponibilidad por WhatsApp."
+  },
+  {
+    "name": "Stronger With You",
+    "category": "Hombre",
+    "family": "Por completar",
+    "notes": "Consulta sus características y disponibilidad por WhatsApp."
+  },
+  {
+    "name": "Ultra Male",
+    "category": "Hombre",
+    "family": "Por completar",
+    "notes": "Consulta sus características y disponibilidad por WhatsApp."
+  },
+  {
+    "name": "Al Noble Ameer",
+    "category": "Hombre",
+    "family": "Por completar",
+    "notes": "Consulta sus características y disponibilidad por WhatsApp."
+  },
+  {
+    "name": "Sublime",
+    "category": "Unisex",
+    "family": "Por completar",
+    "notes": "Consulta sus características y disponibilidad por WhatsApp."
+  },
+  {
+    "name": "Ombre Nomade",
+    "category": "Unisex",
+    "family": "Por completar",
+    "notes": "Consulta sus características y disponibilidad por WhatsApp."
+  },
+  {
+    "name": "Amethyst",
+    "category": "Mujer",
+    "family": "Por completar",
+    "notes": "Consulta sus características y disponibilidad por WhatsApp."
+  },
+  {
+    "name": "Sorbetto Rosso",
+    "category": "Unisex",
+    "family": "Por completar",
+    "notes": "Consulta sus características y disponibilidad por WhatsApp."
+  },
+  {
+    "name": "Oud Maracujá",
+    "category": "Unisex",
+    "family": "Por completar",
+    "notes": "Consulta sus características y disponibilidad por WhatsApp."
+  },
+  {
+    "name": "Baccarat Rouge",
+    "category": "Unisex",
+    "family": "Por completar",
+    "notes": "Consulta sus características y disponibilidad por WhatsApp."
+  },
+  {
+    "name": "Yara Candy",
+    "category": "Mujer",
+    "family": "Por completar",
+    "notes": "Consulta sus características y disponibilidad por WhatsApp."
+  },
+  {
+    "name": "Le Male Elixir",
+    "category": "Hombre",
+    "family": "Por completar",
+    "notes": "Consulta sus características y disponibilidad por WhatsApp."
+  },
+  {
+    "name": "Sauvage Elixir",
+    "category": "Hombre",
+    "family": "Por completar",
+    "notes": "Consulta sus características y disponibilidad por WhatsApp."
+  },
+  {
+    "name": "Le Beau Le Parfum",
+    "category": "Hombre",
+    "family": "Por completar",
+    "notes": "Consulta sus características y disponibilidad por WhatsApp."
+  },
+  {
+    "name": "Parfums de Marly Layton",
+    "category": "Hombre",
+    "family": "Por completar",
+    "notes": "Consulta sus características y disponibilidad por WhatsApp."
+  },
+  {
+    "name": "Valentino Uomo Born in Roma Intense",
+    "category": "Hombre",
+    "family": "Por completar",
+    "notes": "Consulta sus características y disponibilidad por WhatsApp."
+  },
+  {
+    "name": "Afeef",
+    "category": "Unisex",
+    "family": "Por completar",
+    "notes": "Consulta sus características y disponibilidad por WhatsApp."
+  },
+  {
+    "name": "Nebras",
+    "category": "Unisex",
+    "family": "Por completar",
+    "notes": "Consulta sus características y disponibilidad por WhatsApp."
+  },
+  {
+    "name": "212 VIP Men",
+    "category": "Hombre",
+    "family": "Por completar",
+    "notes": "Consulta sus características y disponibilidad por WhatsApp."
+  },
+  {
+    "name": "Nitro Red",
+    "category": "Hombre",
+    "family": "Por completar",
+    "notes": "Consulta sus características y disponibilidad por WhatsApp."
+  },
+  {
+    "name": "Bleu de Chanel",
+    "category": "Hombre",
+    "family": "Por completar",
+    "notes": "Consulta sus características y disponibilidad por WhatsApp."
+  },
+  {
+    "name": "Eros Versace",
+    "category": "Hombre",
+    "family": "Por completar",
+    "notes": "Consulta sus características y disponibilidad por WhatsApp."
+  },
+  {
+    "name": "Givenchy Pour Homme Blue Label",
+    "category": "Hombre",
+    "family": "Por completar",
+    "notes": "Consulta sus características y disponibilidad por WhatsApp."
+  },
+  {
+    "name": "Erba Pura",
+    "category": "Unisex",
+    "family": "Por completar",
+    "notes": "Consulta sus características y disponibilidad por WhatsApp."
+  },
+  {
+    "name": "Odyssey Aqua",
+    "category": "Hombre",
+    "family": "Por completar",
+    "notes": "Consulta sus características y disponibilidad por WhatsApp."
+  },
+  {
+    "name": "Acqua di Gio",
+    "category": "Hombre",
+    "family": "Por completar",
+    "notes": "Consulta sus características y disponibilidad por WhatsApp."
+  },
+  {
+    "name": "Bvlgari Man in Black",
+    "category": "Hombre",
+    "family": "Por completar",
+    "notes": "Consulta sus características y disponibilidad por WhatsApp."
+  },
+  {
+    "name": "1 Million Rabanne",
+    "category": "Hombre",
+    "family": "Por completar",
+    "notes": "Consulta sus características y disponibilidad por WhatsApp."
+  },
+  {
+    "name": "Il Orgasme",
+    "category": "Unisex",
+    "family": "Por completar",
+    "notes": "Consulta sus características y disponibilidad por WhatsApp."
+  },
+  {
+    "name": "Berry On Top",
+    "category": "Mujer",
+    "family": "Por completar",
+    "notes": "Consulta sus características y disponibilidad por WhatsApp."
+  },
+  {
+    "name": "Club de Nuit Woman",
+    "category": "Mujer",
+    "family": "Por completar",
+    "notes": "Consulta sus características y disponibilidad por WhatsApp."
+  },
+  {
+    "name": "Thank U, Next",
+    "category": "Mujer",
+    "family": "Por completar",
+    "notes": "Consulta sus características y disponibilidad por WhatsApp."
+  },
+  {
+    "name": "Black XS",
+    "category": "Hombre",
+    "family": "Por completar",
+    "notes": "Consulta sus características y disponibilidad por WhatsApp."
+  },
+  {
+    "name": "Scandal Pour Homme",
+    "category": "Hombre",
+    "family": "Por completar",
+    "notes": "Consulta sus características y disponibilidad por WhatsApp."
+  },
+  {
+    "name": "1 Million Lucky",
+    "category": "Hombre",
+    "family": "Por completar",
+    "notes": "Consulta sus características y disponibilidad por WhatsApp."
+  },
+  {
+    "name": "Invictus",
+    "category": "Hombre",
+    "family": "Por completar",
+    "notes": "Consulta sus características y disponibilidad por WhatsApp."
+  },
+  {
+    "name": "L’Immensité",
+    "category": "Hombre",
+    "family": "Por completar",
+    "notes": "Consulta sus características y disponibilidad por WhatsApp."
+  },
+  {
+    "name": "Odyssey Marshmallow",
+    "category": "Unisex",
+    "family": "Por completar",
+    "notes": "Consulta sus características y disponibilidad por WhatsApp."
+  },
+  {
+    "name": "Coco Mademoiselle",
+    "category": "Mujer",
+    "family": "Por completar",
+    "notes": "Consulta sus características y disponibilidad por WhatsApp."
+  },
+  {
+    "name": "La Vie Est Belle",
+    "category": "Mujer",
+    "family": "Por completar",
+    "notes": "Consulta sus características y disponibilidad por WhatsApp."
+  },
+  {
+    "name": "Torino23",
+    "category": "Unisex",
+    "family": "Por completar",
+    "notes": "Consulta sus características y disponibilidad por WhatsApp."
+  },
+  {
+    "name": "Roses Musk",
+    "category": "Mujer",
+    "family": "Por completar",
+    "notes": "Consulta sus características y disponibilidad por WhatsApp."
+  },
+  {
+    "name": "Athar",
+    "category": "Unisex",
+    "family": "Por completar",
+    "notes": "Consulta sus características y disponibilidad por WhatsApp."
+  },
+  {
+    "name": "Fakhar Black",
+    "category": "Hombre",
+    "family": "Por completar",
+    "notes": "Consulta sus características y disponibilidad por WhatsApp."
+  },
+  {
+    "name": "Liquid Brun",
+    "category": "Hombre",
+    "family": "Por completar",
+    "notes": "Consulta sus características y disponibilidad por WhatsApp."
+  },
+  {
+    "name": "Jean Lowe Vibe",
+    "category": "Unisex",
+    "family": "Por completar",
+    "notes": "Consulta sus características y disponibilidad por WhatsApp."
+  },
+  {
+    "name": "Red Lacoste",
+    "category": "Hombre",
+    "family": "Por completar",
+    "notes": "Consulta sus características y disponibilidad por WhatsApp."
+  },
+  {
+    "name": "Amber Oud Dubai Night",
+    "category": "Unisex",
+    "family": "Por completar",
+    "notes": "Consulta sus características y disponibilidad por WhatsApp."
+  },
+  {
+    "name": "212 Carolina Herrera",
+    "category": "Mujer",
+    "family": "Por completar",
+    "notes": "Consulta sus características y disponibilidad por WhatsApp."
+  },
+  {
+    "name": "Musamam White Intense",
+    "category": "Unisex",
+    "family": "Por completar",
+    "notes": "Consulta sus características y disponibilidad por WhatsApp."
+  },
+  {
+    "name": "Sceptre Malachite",
+    "category": "Unisex",
+    "family": "Por completar",
+    "notes": "Consulta sus características y disponibilidad por WhatsApp."
+  },
+  {
+    "name": "Chocolate Greedy",
+    "category": "Unisex",
+    "family": "Por completar",
+    "notes": "Consulta sus características y disponibilidad por WhatsApp."
+  },
+  {
+    "name": "Éclaire",
+    "category": "Mujer",
+    "family": "Por completar",
+    "notes": "Consulta sus características y disponibilidad por WhatsApp."
+  },
+  {
+    "name": "Bianco Latte",
+    "category": "Unisex",
+    "family": "Por completar",
+    "notes": "Consulta sus características y disponibilidad por WhatsApp."
+  },
+  {
+    "name": "La Bomba",
+    "category": "Mujer",
+    "family": "Por completar",
+    "notes": "Consulta sus características y disponibilidad por WhatsApp."
+  },
+  {
+    "name": "Tobacco Vanille",
+    "category": "Unisex",
+    "family": "Por completar",
+    "notes": "Consulta sus características y disponibilidad por WhatsApp."
+  },
+  {
+    "name": "L’Eau d’Issey Pour Homme",
+    "category": "Hombre",
+    "family": "Por completar",
+    "notes": "Consulta sus características y disponibilidad por WhatsApp."
+  },
+  {
+    "name": "Hawas Tropical",
+    "category": "Hombre",
+    "family": "Por completar",
+    "notes": "Consulta sus características y disponibilidad por WhatsApp."
+  },
+  {
+    "name": "Nautica Voyage",
+    "category": "Hombre",
+    "family": "Por completar",
+    "notes": "Consulta sus características y disponibilidad por WhatsApp."
+  },
+  {
+    "name": "Cloud de Ariana Grande",
+    "category": "Mujer",
+    "family": "Por completar",
+    "notes": "Consulta sus características y disponibilidad por WhatsApp."
+  },
+  {
+    "name": "Hombre Nómada",
+    "category": "Hombre",
+    "family": "Por completar",
+    "notes": "Consulta sus características y disponibilidad por WhatsApp."
+  },
+  {
+    "name": "Althaïr",
+    "category": "Hombre",
+    "family": "Por completar",
+    "notes": "Consulta sus características y disponibilidad por WhatsApp."
+  },
+  {
+    "name": "Harrods Pure Universe",
+    "category": "Unisex",
+    "family": "Por completar",
+    "notes": "Consulta sus características y disponibilidad por WhatsApp."
+  },
+  {
+    "name": "Creed Silver",
+    "category": "Hombre",
+    "family": "Por completar",
+    "notes": "Consulta sus características y disponibilidad por WhatsApp."
+  },
+  {
+    "name": "Issey Miyake",
+    "category": "Hombre",
+    "family": "Por completar",
+    "notes": "Consulta sus características y disponibilidad por WhatsApp."
+  },
+  {
+    "name": "Intense Café de Montale",
+    "category": "Unisex",
+    "family": "Por completar",
+    "notes": "Consulta sus características y disponibilidad por WhatsApp."
+  },
+  {
+    "name": "Teriaq Intense",
+    "category": "Unisex",
+    "family": "Por completar",
+    "notes": "Consulta sus características y disponibilidad por WhatsApp."
+  },
+  {
+    "name": "Vulcan Feu",
+    "category": "Unisex",
+    "family": "Por completar",
+    "notes": "Consulta sus características y disponibilidad por WhatsApp."
+  },
+  {
+    "name": "Miss Dior",
+    "category": "Mujer",
+    "family": "Por completar",
+    "notes": "Consulta sus características y disponibilidad por WhatsApp."
+  },
+  {
+    "name": "Good Girl de Carolina Herrera",
+    "category": "Mujer",
+    "family": "Por completar",
+    "notes": "Consulta sus características y disponibilidad por WhatsApp."
+  },
+  {
+    "name": "Bvlgari Rain Essence",
+    "category": "Hombre",
+    "family": "Por completar",
+    "notes": "Consulta sus características y disponibilidad por WhatsApp."
+  },
+  {
+    "name": "Maravilla Prestige",
+    "category": "Unisex",
+    "family": "Por completar",
+    "notes": "Consulta sus características y disponibilidad por WhatsApp."
+  }
 ];
-const fixBrand={"Ultra Male":"Jean Paul Gaultier","9PM Night Out":"Afnan","Stronger With You":"Emporio Armani","Art of Universe":"Lattafa","Amethyst":"Lattafa","Sauvage Elixir":"Dior","Pacific Chill":"Louis Vuitton","Bharara King":"Bharara","Amber Oud Gold Edition":"Al Haramain","Mandarin Sky":"Armaf","Go Mango":"Lattafa","Sauvage":"Dior","Amber Rouge":"Orientica","Yum Yum":"Armaf","Al Noble Ameer":"Lattafa","Colombia":"Lattafa"};
-perfumes.forEach(p=>{if(!p.brand||p.brand.includes("por verificar"))p.brand=fixBrand[p.name]||"Aroma Imperial";if(!p.family||p.family==="Por verificar")p.family="Fragancia premium · larga duración";});
-extras.forEach(e=>{if(!perfumes.some(p=>p.name.toLowerCase()===e.name.toLowerCase()))perfumes.push(e);});
+const WA_NUMBER = '573126272909';
+const PRICE = {50:40000,30:25000};
+let activeFilter='Todos', cart=[];
 const $=s=>document.querySelector(s);
-const money=n=>'$'+Math.round(n).toLocaleString('es-CO');
-const grid=$('#products'),search=$('#search'),empty=$('#empty');
-let active='Todos',cart=[];
-const cartKey='aromaImperialCartV1';
-try{cart=JSON.parse(localStorage.getItem(cartKey)||'[]')}catch{cart=[]}
-function save(){try{localStorage.setItem(cartKey,JSON.stringify(cart))}catch{}renderCart()}
-function safe(s){return String(s||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
-function renderProducts(){const q=search.value.trim().toLocaleLowerCase('es');const list=perfumes.filter(p=>(active==='Todos'||p.category===active)&&`${p.name} ${p.brand} ${p.category} ${p.family}`.toLocaleLowerCase('es').includes(q));grid.innerHTML=list.map((p,i)=>`<article class="product"><div class="product-art">${p.image?`<img loading="lazy" src="${safe(p.image)}" alt="${safe(p.name)}">`:'<span class="placeholder">AI</span>'}</div><div class="meta">${safe(p.category)}</div><h3>${safe(p.name)}</h3><div class="brandline">${safe(p.brand)}</div><p class="notes">${safe(p.family)}</p><div class="prices"><div class="price">50 ml<b>$40.000</b></div><div class="price">30 ml<b>$25.000</b></div></div><select class="choose" id="size-${i}"><option value="50">50 ml · $40.000</option><option value="30">30 ml · $25.000</option></select><button class="add" data-add="${safe(p.name)}" data-index="${i}">AGREGAR AL PEDIDO +</button></article>`).join('');empty.hidden=list.length>0;$('#resultsNote').textContent=list.length+' fragancia(s) encontrada(s).';grid.querySelectorAll('[data-add]').forEach(btn=>btn.addEventListener('click',()=>{const p=perfumes.find(x=>x.name===btn.dataset.add);const size=$(`#size-${btn.dataset.index}`).value;const key=p.name+'|'+size;const found=cart.find(x=>x.key===key);if(found)found.qty++;else cart.push({key,name:p.name,brand:p.brand||'',size,qty:1});save();openCart();}));}
-function tier(size,qty){if(qty<=0)return 0;if(size==='50'){if(qty===1)return 40000;if(qty===2)return 70000;return 100000+(qty-3)*30000;}else{if(qty===1)return 25000;if(qty===2)return 50000;return 60000+(qty-3)*20000;}}
-function totals(){let regular=0,total=0;for(const size of['50','30']){const qty=cart.filter(x=>x.size===size).reduce((a,x)=>a+x.qty,0);regular+=qty*(size==='50'?40000:25000);total+=tier(size,qty)}return{regular,total,saving:Math.max(0,regular-total)}}
-function renderCart(){const count=cart.reduce((a,x)=>a+x.qty,0);const t=totals();$('#cartCount').textContent=count;$('#headTotal').textContent=money(t.total);$('#regularTotal').textContent=money(t.regular);$('#savingsTotal').textContent=money(t.saving);$('#cartTotal').textContent=money(t.total);$('#cartItems').innerHTML=cart.length?cart.map((x,i)=>`<div class="cart-row"><div class="cart-row-top"><div><h3>${safe(x.name)}</h3><small>${x.size} ml · ${safe(x.brand)} · ${money(x.size==='50'?40000:25000)} precio individual</small></div><button class="remove" data-remove="${i}">×</button></div><div class="qty-controls"><button data-dec="${i}">−</button><b>${x.qty} unidad(es)</b><button data-inc="${i}">+</button><strong style="margin-left:auto">${money(x.qty*(x.size==='50'?40000:25000))}</strong></div></div>`).join(''):'<div class="empty-cart">Tu carrito está vacío.<br>Agrega tus fragancias favoritas para comenzar.</div>';$('#cartItems').querySelectorAll('[data-remove]').forEach(b=>b.onclick=()=>{cart.splice(+b.dataset.remove,1);save()});$('#cartItems').querySelectorAll('[data-inc]').forEach(b=>b.onclick=()=>{cart[+b.dataset.inc].qty++;save()});$('#cartItems').querySelectorAll('[data-dec]').forEach(b=>b.onclick=()=>{const i=+b.dataset.dec;cart[i].qty--;if(cart[i].qty<=0)cart.splice(i,1);save()});}
-function openCart(){$('#cartPanel').classList.add('open');$('#cartPanel').setAttribute('aria-hidden','false');$('#backdrop').hidden=false;document.body.style.overflow='hidden'}
-function closeCart(){$('#cartPanel').classList.remove('open');$('#cartPanel').setAttribute('aria-hidden','true');$('#backdrop').hidden=true;document.body.style.overflow=''}
-$('#openCart').onclick=openCart;$('#closeCart').onclick=closeCart;$('#backdrop').onclick=closeCart;
-document.querySelectorAll('.filter').forEach(b=>b.addEventListener('click',()=>{active=b.dataset.filter;document.querySelectorAll('.filter').forEach(x=>x.classList.toggle('active',x===b));renderProducts()}));search.addEventListener('input',renderProducts);
-$('#checkout').onclick=()=>{if(!cart.length){alert('Agrega al menos un perfume para continuar.');return}const t=totals();const lines=cart.map(x=>`• ${x.name} (${x.brand}) — ${x.size} ml — cantidad: ${x.qty}`).join('\n');const msg=`Hola, Aroma Imperial. Quiero confirmar este pedido:\n\n${lines}\n\nSubtotal individual: ${money(t.regular)}\nAhorro en combos: ${money(t.saving)}\nTOTAL: ${money(t.total)}\n\nPago: Nequi 3142529926 / Bre-B 0092810093 / Efectivo\nPor favor, confírmenme el pedido y el envío.`;window.open('https://wa.me/573126272909?text='+encodeURIComponent(msg),'_blank','noopener');};
-$('#year').textContent=new Date().getFullYear();renderProducts();renderCart();
+const money=n=>new Intl.NumberFormat('es-CO',{style:'currency',currency:'COP',maximumFractionDigits:0}).format(n);
+const encode=s=>encodeURIComponent(s);
+function promoTotal(size,qty){const unit=PRICE[size]; if(size===50){const promos={1:40000,2:70000,3:100000,4:130000,5:160000,6:190000}; if(promos[qty]!==undefined)return promos[qty]; if(qty>6)return 190000+(qty-6)*30000;}else{if(qty===3)return 60000;}return qty*unit;}
+function visibleProducts(){const q=$('#search').value.trim().toLocaleLowerCase('es');return PRODUCTS.filter(p=>(activeFilter==='Todos'||p.category===activeFilter)&&p.name.toLocaleLowerCase('es').includes(q));}
+function renderProducts(){const items=visibleProducts();$('#products').innerHTML=items.map(p=>{const i=PRODUCTS.indexOf(p);return `<article class="product"><div class="bottle" aria-label="Imagen de ${p.name} no disponible en el archivo recuperado"><span>AI</span></div><div class="product-info"><span class="tag">${p.category}</span><h3>${p.name}</h3><p>${p.family&&p.family!=='Por completar'?p.family+' · ':''}${p.notes&&p.notes!=='Consulta sus características y disponibilidad por WhatsApp.'?p.notes:'Información olfativa por confirmar.'}</p><label class="size-label" for="size-${i}">Presentación</label><select id="size-${i}" class="size-select"><option value="50" selected>50 ml · $40.000</option><option value="30">30 ml · $25.000</option></select><div class="qty"><button aria-label="Disminuir" onclick="changeCardQty(${i},-1)">−</button><input id="qty-${i}" type="number" min="1" value="1"><button aria-label="Aumentar" onclick="changeCardQty(${i},1)">+</button><small>cantidad</small></div><div class="actions"><button class="add" onclick="addToCart(${i})">Agregar al carrito</button></div></div></article>`}).join('')||'<p class="empty">No encontramos perfumes con esa búsqueda.</p>';}
+function changeCardQty(i,d){const e=$(`#qty-${i}`);e.value=Math.max(1,(parseInt(e.value)||1)+d);}
+function addToCart(i){const p=PRODUCTS[i],size=Number($(`#size-${i}`).value),qty=Math.max(1,parseInt($(`#qty-${i}`).value)||1),key=p.name+'|'+size,found=cart.find(x=>x.key===key);if(found)found.qty+=qty;else cart.push({key,name:p.name,category:p.category,size,qty});renderCart();openCart();}
+function cartQty(i,d){cart[i].qty=Math.max(1,cart[i].qty+d);renderCart();}
+function removeItem(i){cart.splice(i,1);renderCart();}
+function totalForCart(){return [50,30].reduce((sum,size)=>sum+promoTotal(size,cart.filter(x=>x.size===size).reduce((n,x)=>n+x.qty,0)),0);}
+function renderCart(){let count=cart.reduce((n,x)=>n+x.qty,0),total=totalForCart(),regular=cart.reduce((n,x)=>n+PRICE[x.size]*x.qty,0);$('#cart-count').textContent=count;$('#cart-items').innerHTML=cart.length?cart.map((x,i)=>`<div class="cart-row"><strong>${x.name}</strong><small>${x.category} · ${x.size} ml</small><div class="qty"><button onclick="cartQty(${i},-1)">−</button><input value="${x.qty}" readonly><button onclick="cartQty(${i},1)">+</button><button class="remove" onclick="removeItem(${i})">Eliminar</button></div><div class="line-total">${money(PRICE[x.size]*x.qty)} · antes de promociones</div></div>`).join(''):'<div class="empty">Tu pedido está vacío. Agrega tus fragancias favoritas.</div>';$('#cart-summary').innerHTML=cart.length?`<div>Subtotal regular: <s>${money(regular)}</s></div><div class="saving">Ahorro por promociones: ${money(regular-total)}</div><strong>Total estimado: ${money(total)}</strong>`:'';}
+function openCart(){$('#cart-drawer').classList.add('open');$('#cart-drawer').setAttribute('aria-hidden','false');}
+function closeCart(){$('#cart-drawer').classList.remove('open');$('#cart-drawer').setAttribute('aria-hidden','true');}
+$('#search').addEventListener('input',renderProducts);$('#filters').addEventListener('click',e=>{const b=e.target.closest('button[data-filter]');if(!b)return;activeFilter=b.dataset.filter;document.querySelectorAll('.filter').forEach(x=>x.classList.toggle('active',x===b));renderProducts();});
+$('#cart-open').addEventListener('click',openCart);$('#cart-close').addEventListener('click',closeCart);$('#cart-drawer').addEventListener('click',e=>{if(e.target.id==='cart-drawer')closeCart();});$('#clear-cart').addEventListener('click',()=>{cart=[];renderCart();});
+$('#send-order').addEventListener('click',()=>{if(!cart.length){alert('Agrega al menos un perfume a tu pedido.');return;}const total=totalForCart();const lines=cart.map(x=>`• ${x.name} — ${x.size} ml × ${x.qty} — ${money(PRICE[x.size]*x.qty)}`).join('\n');const msg=`Hola, Aroma Imperial. Quiero solicitar este pedido:\n${lines}\n\nTotal estimado: ${money(total)}\nPor favor confirmen disponibilidad, pago y envío.`;window.open(`https://wa.me/${WA_NUMBER}?text=${encode(msg)}`,'_blank');});
+renderProducts();renderCart();
