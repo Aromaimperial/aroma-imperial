@@ -10,7 +10,7 @@
 </head>
 <body>
 <main class="shell">
-  <a class="brand" href="../"><span>♛</span><strong>AROMA IMPERIAL<small>PERFUMERÍA · TURBO</small></strong></a>
+  <a class="brand" href="../" aria-label="Volver al catálogo Aroma Imperial"><span>♛</span><strong>AROMA IMPERIAL<small>PERFUMERÍA · TURBO</small></strong></a>
   <section class="panel">
     <p class="eyebrow">ÁREA PRIVADA</p>
     <h1>Administración</h1>
@@ -24,9 +24,26 @@
     </form>
     <button id="reset-button" class="link-button" type="button">Olvidé mi contraseña</button>
     <p id="status" class="status" role="status" aria-live="polite"></p>
-    <section id="dashboard" hidden>
-      <div class="welcome"><span class="eyebrow">SESIÓN AUTORIZADA</span><h2 id="staff-name">Bienvenido</h2><p id="staff-role"></p></div>
-      <p>El acceso está verificado. Los módulos administrativos se habilitarán por etapas después de probar permisos y operaciones.</p>
+    <section id="dashboard" hidden aria-live="polite">
+      <div class="welcome">
+        <span class="eyebrow">SESIÓN AUTORIZADA</span>
+        <h2 id="staff-name">Bienvenido</h2>
+        <p id="staff-role"></p>
+      </div>
+      <div class="dashboard-heading">
+        <div><p class="eyebrow">CENTRO DE CONTROL</p><h2>Panel del negocio</h2></div>
+        <span class="secure-label">Acceso privado</span>
+      </div>
+      <p class="muted">Esta es la estructura inicial. Los módulos se activarán cuando sus conexiones y permisos estén probados; aquí no se muestran cifras de ejemplo ni datos inventados.</p>
+      <div class="module-grid">
+        <article class="module-card"><span class="module-icon">✦</span><h3>Catálogo</h3><p>Productos, referencias, presentaciones, precios e imágenes.</p><span class="module-state">En preparación</span></article>
+        <article class="module-card"><span class="module-icon">▤</span><h3>Inventario</h3><p>Existencias por presentación, lotes y movimientos FIFO.</p><span class="module-state">En preparación</span></article>
+        <article class="module-card"><span class="module-icon">↗</span><h3>Compras y proveedores</h3><p>Recepciones, costos, proveedores y gastos atribuibles.</p><span class="module-state">En preparación</span></article>
+        <article class="module-card"><span class="module-icon">$</span><h3>Ventas y caja</h3><p>Ventas, medios de pago, aperturas y cierres de caja.</p><span class="module-state">En preparación</span></article>
+        <article class="module-card"><span class="module-icon">◎</span><h3>Gastos e informes</h3><p>Gastos operativos, resultados y reportes del negocio.</p><span class="module-state">En preparación</span></article>
+        <article class="module-card"><span class="module-icon">♙</span><h3>Usuarios y permisos</h3><p>Accesos del equipo y roles autorizados.</p><span class="module-state">En preparación</span></article>
+      </div>
+      <div class="dashboard-note"><strong>Próxima validación</strong><p>Antes de habilitar operaciones, probaremos el inicio de sesión, las reglas de Firestore y el acceso exclusivo por rol.</p></div>
       <button id="logout-button" class="secondary" type="button">Cerrar sesión</button>
     </section>
   </section>
