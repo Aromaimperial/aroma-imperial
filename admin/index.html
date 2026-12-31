@@ -30,20 +30,44 @@
         <h2 id="staff-name">Bienvenido</h2>
         <p id="staff-role"></p>
       </div>
-      <div class="dashboard-heading">
-        <div><p class="eyebrow">CENTRO DE CONTROL</p><h2>Panel del negocio</h2></div>
-        <span class="secure-label">Acceso privado</span>
+      <div id="home-view">
+        <div class="dashboard-heading">
+          <div><p class="eyebrow">CENTRO DE CONTROL</p><h2>Panel del negocio</h2></div>
+          <span class="secure-label">Acceso privado</span>
+        </div>
+        <p class="muted">Administra la información del negocio. Los módulos se habilitarán después de validar sus permisos y operaciones.</p>
+        <div class="module-grid">
+          <button class="module-card module-action" id="open-catalog" type="button"><span class="module-icon">✦</span><h3>Catálogo</h3><p>Agregar y editar referencias, presentaciones, precios e imágenes.</p><span class="module-state">Abrir módulo</span></button>
+          <article class="module-card"><span class="module-icon">▤</span><h3>Inventario</h3><p>Existencias por presentación, lotes y movimientos FIFO.</p><span class="module-state">En preparación</span></article>
+          <article class="module-card"><span class="module-icon">↗</span><h3>Compras y proveedores</h3><p>Recepciones, costos, proveedores y gastos atribuibles.</p><span class="module-state">En preparación</span></article>
+          <article class="module-card"><span class="module-icon">$</span><h3>Ventas y caja</h3><p>Ventas, medios de pago, aperturas y cierres de caja.</p><span class="module-state">En preparación</span></article>
+          <article class="module-card"><span class="module-icon">◎</span><h3>Gastos e informes</h3><p>Gastos operativos, resultados y reportes del negocio.</p><span class="module-state">En preparación</span></article>
+          <article class="module-card"><span class="module-icon">♙</span><h3>Usuarios y permisos</h3><p>Accesos del equipo y roles autorizados.</p><span class="module-state">En preparación</span></article>
+        </div>
       </div>
-      <p class="muted">Esta es la estructura inicial. Los módulos se activarán cuando sus conexiones y permisos estén probados; aquí no se muestran cifras de ejemplo ni datos inventados.</p>
-      <div class="module-grid">
-        <article class="module-card"><span class="module-icon">✦</span><h3>Catálogo</h3><p>Productos, referencias, presentaciones, precios e imágenes.</p><span class="module-state">En preparación</span></article>
-        <article class="module-card"><span class="module-icon">▤</span><h3>Inventario</h3><p>Existencias por presentación, lotes y movimientos FIFO.</p><span class="module-state">En preparación</span></article>
-        <article class="module-card"><span class="module-icon">↗</span><h3>Compras y proveedores</h3><p>Recepciones, costos, proveedores y gastos atribuibles.</p><span class="module-state">En preparación</span></article>
-        <article class="module-card"><span class="module-icon">$</span><h3>Ventas y caja</h3><p>Ventas, medios de pago, aperturas y cierres de caja.</p><span class="module-state">En preparación</span></article>
-        <article class="module-card"><span class="module-icon">◎</span><h3>Gastos e informes</h3><p>Gastos operativos, resultados y reportes del negocio.</p><span class="module-state">En preparación</span></article>
-        <article class="module-card"><span class="module-icon">♙</span><h3>Usuarios y permisos</h3><p>Accesos del equipo y roles autorizados.</p><span class="module-state">En preparación</span></article>
-      </div>
-      <div class="dashboard-note"><strong>Próxima validación</strong><p>Antes de habilitar operaciones, probaremos el inicio de sesión, las reglas de Firestore y el acceso exclusivo por rol.</p></div>
+      <section id="catalog-view" hidden>
+        <div class="section-top"><div><p class="eyebrow">GESTIÓN DE PRODUCTOS</p><h2>Catálogo</h2></div><button id="back-home" class="small-button secondary" type="button">Volver al panel</button></div>
+        <p class="muted">Los cambios se guardan en Firestore. Los productos nuevos quedan sin publicar para evitar que aparezcan en la tienda antes de revisarlos.</p>
+        <div class="catalog-toolbar"><input id="catalog-search" type="search" placeholder="Buscar perfume..." aria-label="Buscar perfume"><button id="new-product" class="small-button" type="button">+ Nuevo producto</button></div>
+        <p id="catalog-status" class="status" role="status" aria-live="polite"></p>
+        <div id="product-list" class="product-list"><p class="muted">Cargando catálogo...</p></div>
+        <section id="product-editor" class="editor" hidden>
+          <div class="section-top"><div><p class="eyebrow">FICHA DEL PRODUCTO</p><h3 id="editor-title">Nuevo producto</h3></div><button id="cancel-edit" class="small-button secondary" type="button">Cancelar</button></div>
+          <form id="product-form">
+            <label for="product-name">Nombre de la referencia *</label><input id="product-name" required maxlength="100">
+            <div class="form-row"><div><label for="product-category">Categoría *</label><select id="product-category" required><option value="Hombre">Hombre</option><option value="Mujer">Mujer</option><option value="Unisex">Unisex</option></select></div><div><label for="product-family">Familia olfativa</label><input id="product-family" maxlength="100" placeholder="Por completar"></div></div>
+            <label for="product-notes">Descripción / notas</label><textarea id="product-notes" rows="3" maxlength="1000" placeholder="Escribe solo información confirmada del perfume."></textarea>
+            <div class="form-row"><div><label for="product-card">Ruta de imagen de producto</label><input id="product-card" placeholder="assets/cards/archivo.jpg"></div><div><label for="product-olfactory">Ruta de ficha olfativa</label><input id="product-olfactory" placeholder="assets/olfactory/archivo.jpg"></div></div>
+            <fieldset><legend>Presentaciones y precios (COP)</legend>
+              <label class="check-line"><input id="presentation-50" type="checkbox" checked> Presentación de 50 ml</label><label for="price-50">Precio unitario 50 ml</label><input id="price-50" type="number" min="0" step="500" value="40000">
+              <label class="check-line"><input id="presentation-30" type="checkbox" checked> Presentación de 30 ml</label><label for="price-30">Precio unitario 30 ml</label><input id="price-30" type="number" min="0" step="500" value="25000">
+            </fieldset>
+            <label class="check-line"><input id="product-active" type="checkbox" checked> Producto activo</label>
+            <p class="form-hint">La publicación en la tienda se controla por separado. Este formulario no publica productos.</p>
+            <button id="save-product" type="submit">Guardar producto</button>
+          </form>
+        </section>
+      </section>
       <button id="logout-button" class="secondary" type="button">Cerrar sesión</button>
     </section>
   </section>
