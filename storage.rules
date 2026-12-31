@@ -1,0 +1,10 @@
+rules_version = '2';
+service firebase.storage {
+  match /b/{bucket}/o {
+    // Archivos bloqueados inicialmente. Se habilitarán rutas de catálogo
+    // cuando definamos el flujo de carga y validación de imágenes.
+    match /{allPaths=**} {
+      allow read, write: if false;
+    }
+  }
+}
