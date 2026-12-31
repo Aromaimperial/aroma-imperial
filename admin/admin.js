@@ -38,6 +38,7 @@ function showDashboard(user, staff) {
   $("#staff-name").textContent = staff.displayName || user.email || "Personal autorizado";
   $("#staff-role").textContent = "Rol: " + staff.role;
   $("#open-catalog").hidden = !canManageCatalog(staff.role);
+  $("#import-catalog").hidden = !["owner", "admin"].includes(staff.role);
   form.hidden = true; $("#reset-button").hidden = true; dashboard.hidden = false;
 }
 function slugify(value) {
