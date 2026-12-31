@@ -1,18 +1,24 @@
-AROMA IMPERIAL PERFUMERÍA — CATÁLOGO WEB V3 CORREGIDO
+AROMA IMPERIAL PERFUMERÍA — CATÁLOGO WEB ACTUALIZADO
 
-Base recuperada: aroma-imperial-catalogo-v2-corregido.zip (versión anterior).
-Se conservaron las referencias recuperables, eliminando duplicados y referencias descartadas indicadas por el negocio.
+Se parte de la versión v3-corregido y se conservan las funciones y el diseño existentes.
 
-Incluye:
-- index.html: página del catálogo.
-- styles.css: diseño negro y dorado, adaptable y cuadrícula de dos columnas en móvil.
-- script.js: búsqueda, filtros, selector 50 ml/30 ml, carrito por presentación, cantidades, promociones y pedido por WhatsApp.
+Cambios aplicados:
+- Se incorporaron 39 fichas visuales originales del catálogo PDF compartido, con fotografía del perfume y sus acordes principales.
+- Cada una de esas fichas se puede abrir en tamaño ampliado desde el botón “Ver ficha olfativa”.
+- El resto de referencias permanece en el catálogo sin datos olfativos inventados, a la espera de su ficha de origen.
+- Promociones 50 ml: 1 por $40.000; 2 por $70.000; 3 por $100.000; 4 por $130.000; 5 por $160.000; 6 por $200.000. Para cantidades superiores, se combinan grupos de seis y unidades restantes.
+- Promoción 30 ml: 3 por $60.000; precio unitario $25.000.
+- Se añadió al final la sección de pagos: Nequi Negocios 314 252 9926 y llave Bre-B 0092810093.
+- Se conserva WhatsApp 312 627 2909.
 
-Precios mostrados: 50 ml $40.000; 30 ml $25.000.
-Promociones automáticas: 50 ml, 2 por $70.000 y 3 por $90.000; 30 ml, 3 por $60.000. Para otras cantidades se aplica el precio unitario.
+Archivos:
+- index.html
+- styles.css
+- script.js
+- assets/cards/: fichas del catálogo fuente
 
-WhatsApp: 312 627 2909. El pedido se confirma por WhatsApp; no hay pasarela de pago integrada.
+IMPORTANTE:
+Las fichas disponibles en el PDF fuente muestran el frasco y los acordes principales. No todas incluyen notas de salida, corazón y fondo; no se agregaron datos olfativos no respaldados por el material compartido.
 
-IMPORTANTE SOBRE IMÁGENES Y DATOS: el ZIP recuperado no contenía fotografías reales de los perfumes. Por eso se conserva un marcador visual AI y no se asignan fotografías de productos de forma incorrecta. Varias fichas tienen notas/familias por completar; no se inventaron datos olfativos.
-
-Para publicar: reemplaza los archivos del repositorio GitHub aroma-imperial con estos tres archivos y espera la actualización de GitHub Pages.
+PUBLICACIÓN:
+Reemplaza los archivos del repositorio GitHub del catálogo con el contenido de este ZIP.
