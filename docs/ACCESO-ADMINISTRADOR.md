@@ -1,36 +1,24 @@
-# Acceso privado inicial del administrador
+# Panel administrativo y módulo de catálogo
 
-## Archivos
-- `admin/index.html`: formulario de acceso y estructura visual inicial del panel.
-- `admin/admin.js`: autenticación por correo/contraseña y verificación del documento `staff/{uid}`.
-- `admin/admin.css`: presentación adaptable a móvil y escritorio.
+## Acceso
+- Autenticación por correo electrónico/contraseña con Firebase Authentication.
+- Verificación obligatoria del documento `staff/{uid}`, `active: true` y rol autorizado.
+- Sin registro público de administradores.
 
-## Qué hace y qué no hace
-- No ofrece registro público ni creación de administradores.
-- Inicia sesión mediante Firebase Authentication.
-- Después de autenticar, exige que exista `staff/{uid}`, con `active:true` y un rol permitido.
-- Muestra una estructura inicial de módulos, identificados expresamente como "En preparación".
-- No lee ni modifica inventario, ventas, costos, clientes ni compras.
-- No crea el primer propietario y no concede permisos por sí mismo.
-- No se ha desplegado ni probado contra el proyecto Firebase.
+## Módulo de catálogo implementado
+- Lista documentos de `catalogProducts` y permite buscar por nombre.
+- Crea y edita documentos con nombre, categoría, familia olfativa, descripción, rutas de imágenes y presentaciones de 50 ml / 30 ml.
+- Los precios unitarios iniciales sugeridos son $40.000 para 50 ml y $25.000 para 30 ml; se pueden editar en cada ficha.
+- Permite activar/desactivar productos sin borrar su historial.
+- Los productos nuevos se guardan con `published: false`; no se publican automáticamente.
+- El módulo requiere rol `owner`, `admin`, `manager` o `catalog_editor`.
+- No escribe existencias, costos, proveedores, ventas ni movimientos de inventario.
+- No sube archivos de imagen: conserva rutas de archivos ya alojados en el sitio.
 
-## Configuración manual realizada
-1. Habilitar el proveedor Correo electrónico/Contraseña en Firebase Authentication.
-2. Agregar `aromaimperial.github.io` a los dominios autorizados.
-3. Crear la cuenta del propietario en Authentication y conservar su contraseña de forma privada.
-4. Crear desde Firebase Console el documento `staff/{UID}` con `active: true`, `role: owner` y el correo de la cuenta.
-
-La primera asignación se realiza desde Firebase Console porque las reglas impiden que una persona sin rol se autoasigne permisos. No relajar las reglas para resolver este paso.
-
-## URL prevista después de publicar
-`https://aromaimperial.github.io/aroma-imperial/admin/`
-
-La URL solo estará disponible públicamente después de publicar esta rama. La autenticación y el documento de personal autorizado son obligatorios; la URL no es una medida de seguridad por sí sola.
-
-## Antes de habilitar módulos
-- Probar inicio de sesión y lectura de `staff/{uid}` desde el dominio autorizado.
-- Validar reglas con Firebase Emulator Suite o Rules Playground.
-- Implementar operaciones administrativas con permisos mínimos.
-- No almacenar claves privadas ni credenciales de cuentas de servicio en el repositorio.
-- La configuración web Firebase es identificadora; las reglas de Firestore y Authentication son la barrera de seguridad.
-- Revisar disponibilidad y costos antes de habilitar servicios; no cambiar a Blaze sin autorización expresa.
+## Seguridad y estado
+- Las escrituras se realizan con Firebase Web SDK y quedan sujetas a `firestore.rules`.
+- El documento de personal se consulta antes de mostrar el panel.
+- Este código está en la rama de pruebas `integracion-firebase-admin`; no está desplegado ni probado contra Firebase desde este entorno.
+- Antes de usar datos reales, validar reglas, permisos, errores de autenticación y documentos de prueba.
+- No abrir reglas de Firestore ni almacenar claves privadas en GitHub.
+- No publicar productos ni migrar los 95 registros del preview hasta revisar el catálogo y comprobar la conexión.
