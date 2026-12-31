@@ -83,7 +83,7 @@ Este saldo es privado y se actualiza en la misma operación que los lotes.
 ## 8. Hallazgos del catálogo actual
 - El catálogo actual mantiene el arreglo `PRODUCTS` dentro de `script.js`; aún no lee productos desde Firestore.
 - Cada producto ya tiene `name`, `category`, `family`, `notes`, `image` y `olfactoryImage`, por lo que se puede preparar una migración controlada de esos campos.
-- El cálculo de promoción para seis unidades de 50 ml en el script actual devuelve $200.000 por grupo de seis. La tarifa definida para esta integración es $190.000. No se modifica el archivo público en esta etapa; debe corregirse y probarse antes de habilitar la lectura de precios desde Firestore.
+- El cálculo de promoción para seis unidades de 50 ml en el script actual devuelve $200.000 por grupo de seis. La tarifa vigente definida para esta integración es $200.000 por cada grupo de seis unidades. No se modifica el archivo público en esta etapa; debe corregirse y probarse antes de habilitar la lectura de precios desde Firestore.
 - El catálogo muestra presentaciones de 50 ml y 30 ml, pero el inventario futuro debe separar existencias por presentación y lote.
 
 ## 9. Secuencia de implementación
