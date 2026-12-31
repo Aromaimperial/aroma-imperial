@@ -99,7 +99,7 @@ service cloud.firestore {
         && request.resource.data.diff(resource.data).affectedKeys().hasOnly([
           'displayName', 'photoURL', 'updatedAt'
         ]);
-      allow delete: if isOwner();
+      allow delete: if isOwnerOrAdmin();
     }
 
     match /inventoryBalances/{id} {
@@ -147,7 +147,7 @@ service cloud.firestore {
       allow write: if false;
     }
     match /settings/{id} {
-      allow read, write: if isOwner();
+      allow read, write: if isOwnerOrAdmin();
     }
     match /auditLogs/{id} {
       allow read: if isOwnerOrAdmin();
