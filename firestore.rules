@@ -1,0 +1,162 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function signedIn() { return request.auth != null; }
+    function staffPath() {
+      return /databases/$(database)/documents/staff/$(request.auth.uid);
+    }
+    function activeStaff() {
+      return signedIn()
+        && exists(staffPath())
+        && get(staffPath()).data.active == true;
+    }
+    function staffRole() {
+      return activeStaff() ? get(staffPath()).data.role : 'none';
+    }
+    function hasRole(roles) {
+      return activeStaff() && staffRole() in roles;
+    }
+    function isOwner() { return hasRole(['owner']); }
+    function isOwnerOrAdmin() { return hasRole(['owner', 'admin']); }
+    function canManageCatalog() {
+      return hasRole(['owner', 'admin', 'manager', 'catalog_editor']);
+    }
+    function canReadOperations() {
+      return hasRole(['owner', 'admin', 'manager', 'cashier', 'warehouse']);
+    }
+    function canReadMoney() {
+      return hasRole(['owner', 'admin', 'manager', 'cashier']);
+    }
+    function canReadPeople() {
+      return hasRole(['owner', 'admin', 'manager', 'cashier']);
+    }
+    function validCatalogProduct(data) {
+      return data.keys().hasOnly([
+          'id', 'name', 'category', 'family', 'notes', 'images',
+          'presentations', 'published', 'active', 'sortOrder',
+          'createdAt', 'updatedAt'
+        ])
+        && data.images is map
+        && data.images.keys().hasOnly(['cardPath', 'olfactoryPath'])
+        && data.presentations is list
+        && data.published is bool
+        && data.active is bool;
+    }
+
+    match /catalogProducts/{productId} {
+      // La verificación de personal activo se evalúa primero.
+      allow get, list: if activeStaff()
+        || (resource.data.published == true && resource.data.active == true);
+
+      allow create: if canManageCatalog()
+        && validCatalogProduct(request.resource.data)
+        && (request.resource.data.published == false || isOwnerOrAdmin());
+
+      allow update: if canManageCatalog()
+        && validCatalogProduct(request.resource.data)
+        && (
+          request.resource.data.published == resource.data.published
+          || isOwnerOrAdmin()
+        );
+
+      allow delete: if canManageCatalog();
+    }
+
+    match /publicSettings/{settingId} {
+      allow get, list: if activeStaff() || resource.data.published == true;
+      allow create, update, delete: if isOwnerOrAdmin();
+    }
+
+    match /publicAvailability/{availabilityId} {
+      allow get, list: if activeStaff() || resource.data.available == true;
+      allow create, update, delete: if false;
+    }
+
+    match /catalogCategories/{categoryId} {
+      allow get, list: if activeStaff() || resource.data.published == true;
+      allow create, update, delete: if canManageCatalog();
+    }
+
+    match /staff/{uid} {
+      // Cada empleado puede consultar su propio registro.
+      allow get: if signedIn() && request.auth.uid == uid || isOwner();
+      allow list: if isOwner();
+
+      // Solo el owner administra cuentas y roles.
+      // Se impide modificar o eliminar el propio documento del owner.
+      allow create: if isOwner();
+      allow update, delete: if isOwner() && request.auth.uid != uid;
+    }
+
+    match /users/{uid} {
+      allow get: if signedIn() && (request.auth.uid == uid || isOwnerOrAdmin());
+      allow list: if isOwnerOrAdmin();
+      allow create: if signedIn() && request.auth.uid == uid
+        && request.resource.data.keys().hasOnly([
+          'displayName', 'email', 'photoURL', 'createdAt', 'updatedAt'
+        ]);
+      allow update: if signedIn() && request.auth.uid == uid
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly([
+          'displayName', 'photoURL', 'updatedAt'
+        ]);
+      allow delete: if isOwnerOrAdmin();
+    }
+
+    match /inventoryBalances/{id} {
+      allow read: if hasRole(['owner', 'admin', 'manager', 'warehouse']);
+      allow write: if false;
+    }
+    match /productLots/{id} {
+      allow read: if hasRole(['owner', 'admin', 'manager', 'warehouse']);
+      allow write: if false;
+    }
+    match /inventoryMovements/{id} {
+      allow read: if hasRole(['owner', 'admin', 'manager', 'warehouse']);
+      allow write: if false;
+    }
+    match /purchases/{id} {
+      allow read: if hasRole(['owner', 'admin', 'manager', 'warehouse']);
+      allow write: if false;
+    }
+    match /suppliers/{id} {
+      allow read: if hasRole(['owner', 'admin', 'manager', 'warehouse']);
+      allow write: if false;
+    }
+    match /sales/{id} {
+      allow read: if canReadMoney();
+      allow write: if false;
+    }
+    match /cashSessions/{id} {
+      allow read: if canReadMoney();
+      allow write: if false;
+    }
+    match /cashMovements/{id} {
+      allow read: if canReadMoney();
+      allow write: if false;
+    }
+    match /customers/{id} {
+      allow read: if canReadPeople();
+      allow write: if false;
+    }
+    match /expenses/{id} {
+      allow read: if hasRole(['owner', 'admin', 'manager']);
+      allow write: if false;
+    }
+    match /reports/{id} {
+      allow read: if hasRole(['owner', 'admin', 'manager']);
+      allow write: if false;
+    }
+    match /settings/{id} {
+      allow read, write: if isOwnerOrAdmin();
+    }
+    match /auditLogs/{id} {
+      allow read: if isOwnerOrAdmin();
+      allow write: if false;
+    }
+
+    // Denegar cualquier colección no definida expresamente.
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

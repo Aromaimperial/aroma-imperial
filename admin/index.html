@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#101010">
+<title>Acceso administrativo | Aroma Imperial</title>
+<link rel="stylesheet" href="./admin.css">
+</head>
+<body>
+<main class="shell">
+  <a class="brand" href="../" aria-label="Volver al catálogo Aroma Imperial"><span>♛</span><strong>AROMA IMPERIAL<small>PERFUMERÍA · TURBO</small></strong></a>
+  <section class="panel">
+    <p class="eyebrow">ÁREA PRIVADA</p>
+    <h1>Administración</h1>
+    <p class="muted">Ingresa con la cuenta autorizada de Aroma Imperial.</p>
+    <form id="login-form">
+      <label for="email">Correo electrónico</label>
+      <input id="email" type="email" autocomplete="username" required>
+      <label for="password">Contraseña</label>
+      <input id="password" type="password" autocomplete="current-password" required>
+      <button id="login-button" type="submit">Ingresar</button>
+    </form>
+    <button id="reset-button" class="link-button" type="button">Olvidé mi contraseña</button>
+    <p id="status" class="status" role="status" aria-live="polite"></p>
+    <section id="dashboard" hidden aria-live="polite">
+      <div class="welcome">
+        <span class="eyebrow">SESIÓN AUTORIZADA</span>
+        <h2 id="staff-name">Bienvenido</h2>
+        <p id="staff-role"></p>
+      </div>
+      <div id="home-view">
+        <div class="dashboard-heading">
+          <div><p class="eyebrow">CENTRO DE CONTROL</p><h2>Panel del negocio</h2></div>
+          <span class="secure-label">Acceso privado</span>
+        </div>
+        <p class="muted">Administra la información del negocio. Los módulos se habilitarán después de validar sus permisos y operaciones.</p>
+        <div class="module-grid">
+          <button class="module-card module-action" id="open-catalog" type="button"><span class="module-icon">✦</span><h3>Catálogo</h3><p>Agregar y editar referencias, presentaciones, precios e imágenes.</p><span class="module-state">Abrir módulo</span></button>
+          <article class="module-card"><span class="module-icon">▤</span><h3>Inventario</h3><p>Existencias por presentación, lotes y movimientos FIFO.</p><span class="module-state">En preparación</span></article>
+          <article class="module-card"><span class="module-icon">↗</span><h3>Compras y proveedores</h3><p>Recepciones, costos, proveedores y gastos atribuibles.</p><span class="module-state">En preparación</span></article>
+          <article class="module-card"><span class="module-icon">$</span><h3>Ventas y caja</h3><p>Ventas, medios de pago, aperturas y cierres de caja.</p><span class="module-state">En preparación</span></article>
+          <article class="module-card"><span class="module-icon">◎</span><h3>Gastos e informes</h3><p>Gastos operativos, resultados y reportes del negocio.</p><span class="module-state">En preparación</span></article>
+          <article class="module-card"><span class="module-icon">♙</span><h3>Usuarios y permisos</h3><p>Accesos del equipo y roles autorizados.</p><span class="module-state">En preparación</span></article>
+        </div>
+      </div>
+      <section id="catalog-view" hidden>
+        <div class="section-top"><div><p class="eyebrow">GESTIÓN DE PRODUCTOS</p><h2>Catálogo</h2></div><button id="back-home" class="small-button secondary" type="button">Volver al panel</button></div>
+        <p class="muted">Los cambios se guardan en Firestore. Los productos nuevos quedan sin publicar para evitar que aparezcan en la tienda antes de revisarlos.</p>
+        <div class="catalog-toolbar"><input id="catalog-search" type="search" placeholder="Buscar perfume..." aria-label="Buscar perfume"><button id="new-product" class="small-button" type="button">+ Nuevo producto</button><button id="import-catalog" class="small-button secondary" type="button" hidden>Importar catálogo inicial</button></div><p class="form-hint">La importación crea únicamente referencias que todavía no existen y las deja como borradores. Nunca reemplaza productos existentes.</p>
+        <p id="catalog-status" class="status" role="status" aria-live="polite"></p>
+        <div id="product-list" class="product-list"><p class="muted">Cargando catálogo...</p></div>
+        <section id="product-editor" class="editor" hidden>
+          <div class="section-top"><div><p class="eyebrow">FICHA DEL PRODUCTO</p><h3 id="editor-title">Nuevo producto</h3></div><button id="cancel-edit" class="small-button secondary" type="button">Cancelar</button></div>
+          <form id="product-form">
+            <label for="product-name">Nombre de la referencia *</label><input id="product-name" required maxlength="100">
+            <div class="form-row"><div><label for="product-category">Categoría *</label><select id="product-category" required><option value="Hombre">Hombre</option><option value="Mujer">Mujer</option><option value="Unisex">Unisex</option></select></div><div><label for="product-family">Familia olfativa</label><input id="product-family" maxlength="100" placeholder="Por completar"></div></div>
+            <label for="product-notes">Descripción / notas</label><textarea id="product-notes" rows="3" maxlength="1000" placeholder="Escribe solo información confirmada del perfume."></textarea>
+            <div class="form-row"><div><label for="product-card">Ruta de imagen de producto</label><input id="product-card" placeholder="assets/cards/archivo.jpg"></div><div><label for="product-olfactory">Ruta de ficha olfativa</label><input id="product-olfactory" placeholder="assets/olfactory/archivo.jpg"></div></div>
+            <fieldset><legend>Presentaciones y precios (COP)</legend>
+              <label class="check-line"><input id="presentation-50" type="checkbox" checked> Presentación de 50 ml</label><label for="price-50">Precio unitario 50 ml</label><input id="price-50" type="number" min="0" step="500" value="40000">
+              <label class="check-line"><input id="presentation-30" type="checkbox" checked> Presentación de 30 ml</label><label for="price-30">Precio unitario 30 ml</label><input id="price-30" type="number" min="0" step="500" value="25000">
+            </fieldset>
+            <label class="check-line"><input id="product-active" type="checkbox" checked> Producto activo</label>
+            <p class="form-hint">La publicación en la tienda se controla por separado. Este formulario no publica productos.</p>
+            <button id="save-product" type="submit">Guardar producto</button>
+          </form>
+        </section>
+      </section>
+      <button id="logout-button" class="secondary" type="button">Cerrar sesión</button>
+    </section>
+  </section>
+  <p class="footnote">Acceso restringido. No existe registro público de administradores.</p>
+</main>
+<script type="module" src="./admin.js"></script>
+</body>
+</html>

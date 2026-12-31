@@ -1,0 +1,2497 @@
+{
+  "schemaVersion": 1,
+  "source": "script.js / PRODUCTS",
+  "status": "PREVIEW_ONLY_NOT_IMPORTED",
+  "pricing": {
+    "currency": "COP",
+    "unitPrices": {
+      "30": 25000,
+      "50": 40000
+    },
+    "promotions50": {
+      "1": 40000,
+      "2": 70000,
+      "3": 100000,
+      "4": 130000,
+      "5": 160000,
+      "6": 200000
+    },
+    "promotions30": {
+      "1": 25000,
+      "2": 50000,
+      "3": 60000
+    }
+  },
+  "products": [
+    {
+      "id": "mandarin-sky",
+      "name": "Mandarin Sky",
+      "category": "Hombre",
+      "family": "Por completar",
+      "notes": "Consulta sus características y disponibilidad por WhatsApp.",
+      "images": {
+        "cardPath": "assets/cards/mandarin-sky.jpg",
+        "olfactoryPath": "assets/olfactory/p10-xref880.jpg"
+      },
+      "presentations": [
+        {
+          "sizeMl": 50,
+          "unitPrice": 40000,
+          "active": true
+        },
+        {
+          "sizeMl": 30,
+          "unitPrice": 25000,
+          "active": true
+        }
+      ],
+      "published": false,
+      "active": true,
+      "sortOrder": 1
+    },
+    {
+      "id": "go-mango",
+      "name": "Go Mango",
+      "category": "Unisex",
+      "family": "Por completar",
+      "notes": "Consulta sus características y disponibilidad por WhatsApp.",
+      "images": {
+        "cardPath": "assets/cards/go-mango.jpg",
+        "olfactoryPath": "assets/olfactory/p10-xref886.jpg"
+      },
+      "presentations": [
+        {
+          "sizeMl": 50,
+          "unitPrice": 40000,
+          "active": true
+        },
+        {
+          "sizeMl": 30,
+          "unitPrice": 25000,
+          "active": true
+        }
+      ],
+      "published": false,
+      "active": true,
+      "sortOrder": 2
+    },
+    {
+      "id": "orientica-amber-rouge",
+      "name": "Orientica Amber Rouge",
+      "category": "Unisex",
+      "family": "Por completar",
+      "notes": "Consulta sus características y disponibilidad por WhatsApp.",
+      "images": {
+        "cardPath": "assets/cards/orientica-amber-rouge.jpg",
+        "olfactoryPath": "assets/olfactory/p10-xref889.jpg"
+      },
+      "presentations": [
+        {
+          "sizeMl": 50,
+          "unitPrice": 40000,
+          "active": true
+        },
+        {
+          "sizeMl": 30,
+          "unitPrice": 25000,
+          "active": true
+        }
+      ],
+      "published": false,
+      "active": true,
+      "sortOrder": 3
+    },
+    {
+      "id": "sauvage-dior",
+      "name": "Sauvage Dior",
+      "category": "Hombre",
+      "family": "Por completar",
+      "notes": "Consulta sus características y disponibilidad por WhatsApp.",
+      "images": {
+        "cardPath": "assets/cards/sauvage-dior.jpg",
+        "olfactoryPath": "assets/olfactory/p10-xref883.jpg"
+      },
+      "presentations": [
+        {
+          "sizeMl": 50,
+          "unitPrice": 40000,
+          "active": true
+        },
+        {
+          "sizeMl": 30,
+          "unitPrice": 25000,
+          "active": true
+        }
+      ],
+      "published": false,
+      "active": true,
+      "sortOrder": 4
+    },
+    {
+      "id": "santal-33",
+      "name": "Santal 33",
+      "category": "Unisex",
+      "family": "Por completar",
+      "notes": "Consulta sus características y disponibilidad por WhatsApp.",
+      "images": {
+        "cardPath": "assets/cards/santal-33.jpg",
+        "olfactoryPath": "assets/olfactory/p03-xref753.jpg"
+      },
+      "presentations": [
+        {
+          "sizeMl": 50,
+          "unitPrice": 40000,
+          "active": true
+        },
+        {
+          "sizeMl": 30,
+          "unitPrice": 25000,
+          "active": true
+        }
+      ],
+      "published": false,
+      "active": true,
+      "sortOrder": 5
+    },
+    {
+      "id": "creed-aventus",
+      "name": "Creed Aventus",
+      "category": "Hombre",
+      "family": "Por completar",
+      "notes": "Consulta sus características y disponibilidad por WhatsApp.",
+      "images": {
+        "cardPath": "assets/cards/creed-aventus.jpg",
+        "olfactoryPath": "assets/olfactory/p03-xref747.jpg"
+      },
+      "presentations": [
+        {
+          "sizeMl": 50,
+          "unitPrice": 40000,
+          "active": true
+        },
+        {
+          "sizeMl": 30,
+          "unitPrice": 25000,
+          "active": true
+        }
+      ],
+      "published": false,
+      "active": true,
+      "sortOrder": 6
+    },
+    {
+      "id": "summer-hammer",
+      "name": "Summer Hammer",
+      "category": "Unisex",
+      "family": "Por completar",
+      "notes": "Consulta sus características y disponibilidad por WhatsApp.",
+      "images": {
+        "cardPath": "assets/cards/summer-hammer.jpg",
+        "olfactoryPath": "assets/olfactory/p03-xref756.jpg"
+      },
+      "presentations": [
+        {
+          "sizeMl": 50,
+          "unitPrice": 40000,
+          "active": true
+        },
+        {
+          "sizeMl": 30,
+          "unitPrice": 25000,
+          "active": true
+        }
+      ],
+      "published": false,
+      "active": true,
+      "sortOrder": 7
+    },
+    {
+      "id": "art-of-universe",
+      "name": "Art of Universe",
+      "category": "Unisex",
+      "family": "Por completar",
+      "notes": "Consulta sus características y disponibilidad por WhatsApp.",
+      "images": {
+        "cardPath": "assets/cards/art-of-universe.jpg",
+        "olfactoryPath": "assets/olfactory/p03-xref750.jpg"
+      },
+      "presentations": [
+        {
+          "sizeMl": 50,
+          "unitPrice": 40000,
+          "active": true
+        },
+        {
+          "sizeMl": 30,
+          "unitPrice": 25000,
+          "active": true
+        }
+      ],
+      "published": false,
+      "active": true,
+      "sortOrder": 8
+    },
+    {
+      "id": "club-de-nuit-intense-man",
+      "name": "Club de Nuit Intense Man",
+      "category": "Hombre",
+      "family": "Por completar",
+      "notes": "Consulta sus características y disponibilidad por WhatsApp.",
+      "images": {
+        "cardPath": "assets/cards/club-de-nuit-intense-man.jpg",
+        "olfactoryPath": "assets/olfactory/p11-xref902.jpg"
+      },
+      "presentations": [
+        {
+          "sizeMl": 50,
+          "unitPrice": 40000,
+          "active": true
+        },
+        {
+          "sizeMl": 30,
+          "unitPrice": 25000,
+          "active": true
+        }
+      ],
+      "published": false,
+      "active": true,
+      "sortOrder": 9
+    },
+    {
+      "id": "yum-yum",
+      "name": "Yum Yum",
+      "category": "Mujer",
+      "family": "Por completar",
+      "notes": "Consulta sus características y disponibilidad por WhatsApp.",
+      "images": {
+        "cardPath": "assets/cards/yum-yum.jpg",
+        "olfactoryPath": "assets/olfactory/p11-xref905.jpg"
+      },
+      "presentations": [
+        {
+          "sizeMl": 50,
+          "unitPrice": 40000,
+          "active": true
+        },
+        {
+          "sizeMl": 30,
+          "unitPrice": 25000,
+          "active": true
+        }
+      ],
+      "published": false,
+      "active": true,
+      "sortOrder": 10
+    },
+    {
+      "id": "colombia",
+      "name": "Colombia",
+      "category": "Unisex",
+      "family": "Por completar",
+      "notes": "Consulta sus características y disponibilidad por WhatsApp.",
+      "images": {
+        "cardPath": "assets/cards/colombia.jpg",
+        "olfactoryPath": "assets/olfactory/p09-xref867.jpg"
+      },
+      "presentations": [
+        {
+          "sizeMl": 50,
+          "unitPrice": 40000,
+          "active": true
+        },
+        {
+          "sizeMl": 30,
+          "unitPrice": 25000,
+          "active": true
+        }
+      ],
+      "published": false,
+      "active": true,
+      "sortOrder": 11
+    },
+    {
+      "id": "arabians-tonka",
+      "name": "Arabians Tonka",
+      "category": "Unisex",
+      "family": "Por completar",
+      "notes": "Consulta sus características y disponibilidad por WhatsApp.",
+      "images": {
+        "cardPath": "assets/cards/arabians-tonka.jpg",
+        "olfactoryPath": "assets/olfactory/p09-xref861.jpg"
+      },
+      "presentations": [
+        {
+          "sizeMl": 50,
+          "unitPrice": 40000,
+          "active": true
+        },
+        {
+          "sizeMl": 30,
+          "unitPrice": 25000,
+          "active": true
+        }
+      ],
+      "published": false,
+      "active": true,
+      "sortOrder": 12
+    },
+    {
+      "id": "his-confession",
+      "name": "His Confession",
+      "category": "Hombre",
+      "family": "Por completar",
+      "notes": "Consulta sus características y disponibilidad por WhatsApp.",
+      "images": {
+        "cardPath": "assets/cards/his-confession.jpg",
+        "olfactoryPath": "assets/olfactory/p09-his-confession.jpg"
+      },
+      "presentations": [
+        {
+          "sizeMl": 50,
+          "unitPrice": 40000,
+          "active": true
+        },
+        {
+          "sizeMl": 30,
+          "unitPrice": 25000,
+          "active": true
+        }
+      ],
+      "published": false,
+      "active": true,
+      "sortOrder": 13
+    },
+    {
+      "id": "asad-bourbon",
+      "name": "Asad Bourbon",
+      "category": "Hombre",
+      "family": "Por completar",
+      "notes": "Consulta sus características y disponibilidad por WhatsApp.",
+      "images": {
+        "cardPath": "assets/cards/asad-bourbon.jpg",
+        "olfactoryPath": "assets/olfactory/p09-asad-bourbon.jpg"
+      },
+      "presentations": [
+        {
+          "sizeMl": 50,
+          "unitPrice": 40000,
+          "active": true
+        },
+        {
+          "sizeMl": 30,
+          "unitPrice": 25000,
+          "active": true
+        }
+      ],
+      "published": false,
+      "active": true,
+      "sortOrder": 14
+    },
+    {
+      "id": "al-haramain-amber-oud-gold-edition",
+      "name": "Al Haramain Amber Oud Gold Edition",
+      "category": "Unisex",
+      "family": "Por completar",
+      "notes": "Consulta sus características y disponibilidad por WhatsApp.",
+      "images": {
+        "cardPath": "assets/cards/al-haramain-amber-oud-gold-edition.jpg",
+        "olfactoryPath": "assets/olfactory/p08-xref848.jpg"
+      },
+      "presentations": [
+        {
+          "sizeMl": 50,
+          "unitPrice": 40000,
+          "active": true
+        },
+        {
+          "sizeMl": 30,
+          "unitPrice": 25000,
+          "active": true
+        }
+      ],
+      "published": false,
+      "active": true,
+      "sortOrder": 15
+    },
+    {
+      "id": "imagination",
+      "name": "Imagination",
+      "category": "Hombre",
+      "family": "Por completar",
+      "notes": "Consulta sus características y disponibilidad por WhatsApp.",
+      "images": {
+        "cardPath": "assets/cards/imagination.jpg",
+        "olfactoryPath": "assets/olfactory/p08-xref842.jpg"
+      },
+      "presentations": [
+        {
+          "sizeMl": 50,
+          "unitPrice": 40000,
+          "active": true
+        },
+        {
+          "sizeMl": 30,
+          "unitPrice": 25000,
+          "active": true
+        }
+      ],
+      "published": false,
+      "active": true,
+      "sortOrder": 16
+    },
+    {
+      "id": "mayar",
+      "name": "Mayar",
+      "category": "Mujer",
+      "family": "Por completar",
+      "notes": "Consulta sus características y disponibilidad por WhatsApp.",
+      "images": {
+        "cardPath": "assets/cards/mayar.jpg",
+        "olfactoryPath": "assets/olfactory/p08-xref851.jpg"
+      },
+      "presentations": [
+        {
+          "sizeMl": 50,
+          "unitPrice": 40000,
+          "active": true
+        },
+        {
+          "sizeMl": 30,
+          "unitPrice": 25000,
+          "active": true
+        }
+      ],
+      "published": false,
+      "active": true,
+      "sortOrder": 17
+    },
+    {
+      "id": "bharara-king",
+      "name": "Bharara King",
+      "category": "Hombre",
+      "family": "Por completar",
+      "notes": "Consulta sus características y disponibilidad por WhatsApp.",
+      "images": {
+        "cardPath": "assets/cards/bharara-king.jpg",
+        "olfactoryPath": "assets/olfactory/p08-xref845.jpg"
+      },
+      "presentations": [
+        {
+          "sizeMl": 50,
+          "unitPrice": 40000,
+          "active": true
+        },
+        {
+          "sizeMl": 30,
+          "unitPrice": 25000,
+          "active": true
+        }
+      ],
+      "published": false,
+      "active": true,
+      "sortOrder": 18
+    },
+    {
+      "id": "atlas",
+      "name": "Atlas",
+      "category": "Hombre",
+      "family": "Por completar",
+      "notes": "Consulta sus características y disponibilidad por WhatsApp.",
+      "images": {
+        "cardPath": "assets/cards/atlas.jpg",
+        "olfactoryPath": "assets/olfactory/p07-xref829.jpg"
+      },
+      "presentations": [
+        {
+          "sizeMl": 50,
+          "unitPrice": 40000,
+          "active": true
+        },
+        {
+          "sizeMl": 30,
+          "unitPrice": 25000,
+          "active": true
+        }
+      ],
+      "published": false,
+      "active": true,
+      "sortOrder": 19
+    },
+    {
+      "id": "pacific-chill",
+      "name": "Pacific Chill",
+      "category": "Unisex",
+      "family": "Por completar",
+      "notes": "Consulta sus características y disponibilidad por WhatsApp.",
+      "images": {
+        "cardPath": "assets/cards/pacific-chill.jpg",
+        "olfactoryPath": "assets/olfactory/p07-xref823.jpg"
+      },
+      "presentations": [
+        {
+          "sizeMl": 50,
+          "unitPrice": 40000,
+          "active": true
+        },
+        {
+          "sizeMl": 30,
+          "unitPrice": 25000,
+          "active": true
+        }
+      ],
+      "published": false,
+      "active": true,
+      "sortOrder": 20
+    },
+    {
+      "id": "light-blue",
+      "name": "Light Blue",
+      "category": "Mujer",
+      "family": "Por completar",
+      "notes": "Consulta sus características y disponibilidad por WhatsApp.",
+      "images": {
+        "cardPath": "assets/cards/light-blue.jpg",
+        "olfactoryPath": "assets/olfactory/p07-xref832.jpg"
+      },
+      "presentations": [
+        {
+          "sizeMl": 50,
+          "unitPrice": 40000,
+          "active": true
+        },
+        {
+          "sizeMl": 30,
+          "unitPrice": 25000,
+          "active": true
+        }
+      ],
+      "published": false,
+      "active": true,
+      "sortOrder": 21
+    },
+    {
+      "id": "hawas-for-him",
+      "name": "Hawas For Him",
+      "category": "Hombre",
+      "family": "Por completar",
+      "notes": "Consulta sus características y disponibilidad por WhatsApp.",
+      "images": {
+        "cardPath": "assets/cards/hawas-for-him.jpg",
+        "olfactoryPath": "assets/olfactory/p07-xref826.jpg"
+      },
+      "presentations": [
+        {
+          "sizeMl": 50,
+          "unitPrice": 40000,
+          "active": true
+        },
+        {
+          "sizeMl": 30,
+          "unitPrice": 25000,
+          "active": true
+        }
+      ],
+      "published": false,
+      "active": true,
+      "sortOrder": 22
+    },
+    {
+      "id": "9pm-night-out",
+      "name": "9PM Night Out",
+      "category": "Hombre",
+      "family": "Por completar",
+      "notes": "Consulta sus características y disponibilidad por WhatsApp.",
+      "images": {
+        "cardPath": "assets/cards/9pm-night-out.jpg",
+        "olfactoryPath": "assets/olfactory/p02-xref732.jpg"
+      },
+      "presentations": [
+        {
+          "sizeMl": 50,
+          "unitPrice": 40000,
+          "active": true
+        },
+        {
+          "sizeMl": 30,
+          "unitPrice": 25000,
+          "active": true
+        }
+      ],
+      "published": false,
+      "active": true,
+      "sortOrder": 23
+    },
+    {
+      "id": "hawas-fire",
+      "name": "Hawas Fire",
+      "category": "Unisex",
+      "family": "Por completar",
+      "notes": "Consulta sus características y disponibilidad por WhatsApp.",
+      "images": {
+        "cardPath": "assets/cards/hawas-fire.jpg",
+        "olfactoryPath": "assets/olfactory/p02-xref726.jpg"
+      },
+      "presentations": [
+        {
+          "sizeMl": 50,
+          "unitPrice": 40000,
+          "active": true
+        },
+        {
+          "sizeMl": 30,
+          "unitPrice": 25000,
+          "active": true
+        }
+      ],
+      "published": false,
+      "active": true,
+      "sortOrder": 24
+    },
+    {
+      "id": "stronger-with-you",
+      "name": "Stronger With You",
+      "category": "Hombre",
+      "family": "Por completar",
+      "notes": "Consulta sus características y disponibilidad por WhatsApp.",
+      "images": {
+        "cardPath": "assets/cards/stronger-with-you.jpg",
+        "olfactoryPath": "assets/olfactory/p02-xref735.jpg"
+      },
+      "presentations": [
+        {
+          "sizeMl": 50,
+          "unitPrice": 40000,
+          "active": true
+        },
+        {
+          "sizeMl": 30,
+          "unitPrice": 25000,
+          "active": true
+        }
+      ],
+      "published": false,
+      "active": true,
+      "sortOrder": 25
+    },
+    {
+      "id": "ultra-male",
+      "name": "Ultra Male",
+      "category": "Hombre",
+      "family": "Por completar",
+      "notes": "Consulta sus características y disponibilidad por WhatsApp.",
+      "images": {
+        "cardPath": "assets/cards/ultra-male.jpg",
+        "olfactoryPath": "assets/olfactory/p02-xref729.jpg"
+      },
+      "presentations": [
+        {
+          "sizeMl": 50,
+          "unitPrice": 40000,
+          "active": true
+        },
+        {
+          "sizeMl": 30,
+          "unitPrice": 25000,
+          "active": true
+        }
+      ],
+      "published": false,
+      "active": true,
+      "sortOrder": 26
+    },
+    {
+      "id": "al-noble-ameer",
+      "name": "Al Noble Ameer",
+      "category": "Hombre",
+      "family": "Por completar",
+      "notes": "Consulta sus características y disponibilidad por WhatsApp.",
+      "images": {
+        "cardPath": "assets/cards/al-noble-ameer.jpg",
+        "olfactoryPath": "assets/olfactory/p04-xref766.jpg"
+      },
+      "presentations": [
+        {
+          "sizeMl": 50,
+          "unitPrice": 40000,
+          "active": true
+        },
+        {
+          "sizeMl": 30,
+          "unitPrice": 25000,
+          "active": true
+        }
+      ],
+      "published": false,
+      "active": true,
+      "sortOrder": 27
+    },
+    {
+      "id": "sublime",
+      "name": "Sublime",
+      "category": "Unisex",
+      "family": "Por completar",
+      "notes": "Consulta sus características y disponibilidad por WhatsApp.",
+      "images": {
+        "cardPath": "assets/cards/sublime.jpg",
+        "olfactoryPath": "assets/olfactory/p04-xref772.jpg"
+      },
+      "presentations": [
+        {
+          "sizeMl": 50,
+          "unitPrice": 40000,
+          "active": true
+        },
+        {
+          "sizeMl": 30,
+          "unitPrice": 25000,
+          "active": true
+        }
+      ],
+      "published": false,
+      "active": true,
+      "sortOrder": 28
+    },
+    {
+      "id": "ombre-nomade",
+      "name": "Ombre Nomade",
+      "category": "Unisex",
+      "family": "Por completar",
+      "notes": "Consulta sus características y disponibilidad por WhatsApp.",
+      "images": {
+        "cardPath": "assets/cards/ombre-nomade.jpg",
+        "olfactoryPath": "assets/olfactory/p04-xref769.jpg"
+      },
+      "presentations": [
+        {
+          "sizeMl": 50,
+          "unitPrice": 40000,
+          "active": true
+        },
+        {
+          "sizeMl": 30,
+          "unitPrice": 25000,
+          "active": true
+        }
+      ],
+      "published": false,
+      "active": true,
+      "sortOrder": 29
+    },
+    {
+      "id": "amethyst",
+      "name": "Amethyst",
+      "category": "Mujer",
+      "family": "Por completar",
+      "notes": "Consulta sus características y disponibilidad por WhatsApp.",
+      "images": {
+        "cardPath": "assets/cards/amethyst.jpg",
+        "olfactoryPath": "assets/olfactory/p04-xref775.jpg"
+      },
+      "presentations": [
+        {
+          "sizeMl": 50,
+          "unitPrice": 40000,
+          "active": true
+        },
+        {
+          "sizeMl": 30,
+          "unitPrice": 25000,
+          "active": true
+        }
+      ],
+      "published": false,
+      "active": true,
+      "sortOrder": 30
+    },
+    {
+      "id": "sorbetto-rosso",
+      "name": "Sorbetto Rosso",
+      "category": "Unisex",
+      "family": "Por completar",
+      "notes": "Consulta sus características y disponibilidad por WhatsApp.",
+      "images": {
+        "cardPath": "assets/cards/sorbetto-rosso.jpg",
+        "olfactoryPath": "assets/olfactory/p05-xref791.jpg"
+      },
+      "presentations": [
+        {
+          "sizeMl": 50,
+          "unitPrice": 40000,
+          "active": true
+        },
+        {
+          "sizeMl": 30,
+          "unitPrice": 25000,
+          "active": true
+        }
+      ],
+      "published": false,
+      "active": true,
+      "sortOrder": 31
+    },
+    {
+      "id": "oud-maracuja",
+      "name": "Oud Maracujá",
+      "category": "Unisex",
+      "family": "Por completar",
+      "notes": "Consulta sus características y disponibilidad por WhatsApp.",
+      "images": {
+        "cardPath": "assets/cards/oud-maracuja.jpg",
+        "olfactoryPath": "assets/olfactory/p05-xref785.jpg"
+      },
+      "presentations": [
+        {
+          "sizeMl": 50,
+          "unitPrice": 40000,
+          "active": true
+        },
+        {
+          "sizeMl": 30,
+          "unitPrice": 25000,
+          "active": true
+        }
+      ],
+      "published": false,
+      "active": true,
+      "sortOrder": 32
+    },
+    {
+      "id": "baccarat-rouge",
+      "name": "Baccarat Rouge",
+      "category": "Unisex",
+      "family": "Por completar",
+      "notes": "Consulta sus características y disponibilidad por WhatsApp.",
+      "images": {
+        "cardPath": "assets/cards/baccarat-rouge.jpg",
+        "olfactoryPath": "assets/olfactory/p05-xref794.jpg"
+      },
+      "presentations": [
+        {
+          "sizeMl": 50,
+          "unitPrice": 40000,
+          "active": true
+        },
+        {
+          "sizeMl": 30,
+          "unitPrice": 25000,
+          "active": true
+        }
+      ],
+      "published": false,
+      "active": true,
+      "sortOrder": 33
+    },
+    {
+      "id": "yara-candy",
+      "name": "Yara Candy",
+      "category": "Mujer",
+      "family": "Por completar",
+      "notes": "Consulta sus características y disponibilidad por WhatsApp.",
+      "images": {
+        "cardPath": "assets/cards/yara-candy.jpg",
+        "olfactoryPath": "assets/olfactory/p05-xref788.jpg"
+      },
+      "presentations": [
+        {
+          "sizeMl": 50,
+          "unitPrice": 40000,
+          "active": true
+        },
+        {
+          "sizeMl": 30,
+          "unitPrice": 25000,
+          "active": true
+        }
+      ],
+      "published": false,
+      "active": true,
+      "sortOrder": 34
+    },
+    {
+      "id": "le-male-elixir",
+      "name": "Le Male Elixir",
+      "category": "Hombre",
+      "family": "Por completar",
+      "notes": "Consulta sus características y disponibilidad por WhatsApp.",
+      "images": {
+        "cardPath": "assets/cards/le-male-elixir.jpg",
+        "olfactoryPath": "assets/olfactory/p06-xref810.jpg"
+      },
+      "presentations": [
+        {
+          "sizeMl": 50,
+          "unitPrice": 40000,
+          "active": true
+        },
+        {
+          "sizeMl": 30,
+          "unitPrice": 25000,
+          "active": true
+        }
+      ],
+      "published": false,
+      "active": true,
+      "sortOrder": 35
+    },
+    {
+      "id": "sauvage-elixir",
+      "name": "Sauvage Elixir",
+      "category": "Hombre",
+      "family": "Por completar",
+      "notes": "Consulta sus características y disponibilidad por WhatsApp.",
+      "images": {
+        "cardPath": "assets/cards/sauvage-elixir.jpg",
+        "olfactoryPath": "assets/olfactory/p06-xref804.jpg"
+      },
+      "presentations": [
+        {
+          "sizeMl": 50,
+          "unitPrice": 40000,
+          "active": true
+        },
+        {
+          "sizeMl": 30,
+          "unitPrice": 25000,
+          "active": true
+        }
+      ],
+      "published": false,
+      "active": true,
+      "sortOrder": 36
+    },
+    {
+      "id": "le-beau-le-parfum",
+      "name": "Le Beau Le Parfum",
+      "category": "Hombre",
+      "family": "Por completar",
+      "notes": "Consulta sus características y disponibilidad por WhatsApp.",
+      "images": {
+        "cardPath": "assets/cards/le-beau-le-parfum.jpg",
+        "olfactoryPath": "assets/olfactory/p06-xref807.jpg"
+      },
+      "presentations": [
+        {
+          "sizeMl": 50,
+          "unitPrice": 40000,
+          "active": true
+        },
+        {
+          "sizeMl": 30,
+          "unitPrice": 25000,
+          "active": true
+        }
+      ],
+      "published": false,
+      "active": true,
+      "sortOrder": 37
+    },
+    {
+      "id": "parfums-de-marly-layton",
+      "name": "Parfums de Marly Layton",
+      "category": "Hombre",
+      "family": "Por completar",
+      "notes": "Consulta sus características y disponibilidad por WhatsApp.",
+      "images": {
+        "cardPath": "assets/cards/parfums-de-marly-layton.jpg",
+        "olfactoryPath": null
+      },
+      "presentations": [
+        {
+          "sizeMl": 50,
+          "unitPrice": 40000,
+          "active": true
+        },
+        {
+          "sizeMl": 30,
+          "unitPrice": 25000,
+          "active": true
+        }
+      ],
+      "published": false,
+      "active": true,
+      "sortOrder": 38
+    },
+    {
+      "id": "valentino-uomo-born-in-roma-intense",
+      "name": "Valentino Uomo Born in Roma Intense",
+      "category": "Hombre",
+      "family": "Por completar",
+      "notes": "Consulta sus características y disponibilidad por WhatsApp.",
+      "images": {
+        "cardPath": null,
+        "olfactoryPath": null
+      },
+      "presentations": [
+        {
+          "sizeMl": 50,
+          "unitPrice": 40000,
+          "active": true
+        },
+        {
+          "sizeMl": 30,
+          "unitPrice": 25000,
+          "active": true
+        }
+      ],
+      "published": false,
+      "active": true,
+      "sortOrder": 39
+    },
+    {
+      "id": "afeef",
+      "name": "Afeef",
+      "category": "Unisex",
+      "family": "Por completar",
+      "notes": "Consulta sus características y disponibilidad por WhatsApp.",
+      "images": {
+        "cardPath": null,
+        "olfactoryPath": null
+      },
+      "presentations": [
+        {
+          "sizeMl": 50,
+          "unitPrice": 40000,
+          "active": true
+        },
+        {
+          "sizeMl": 30,
+          "unitPrice": 25000,
+          "active": true
+        }
+      ],
+      "published": false,
+      "active": true,
+      "sortOrder": 40
+    },
+    {
+      "id": "nebras",
+      "name": "Nebras",
+      "category": "Unisex",
+      "family": "Por completar",
+      "notes": "Consulta sus características y disponibilidad por WhatsApp.",
+      "images": {
+        "cardPath": null,
+        "olfactoryPath": null
+      },
+      "presentations": [
+        {
+          "sizeMl": 50,
+          "unitPrice": 40000,
+          "active": true
+        },
+        {
+          "sizeMl": 30,
+          "unitPrice": 25000,
+          "active": true
+        }
+      ],
+      "published": false,
+      "active": true,
+      "sortOrder": 41
+    },
+    {
+      "id": "212-vip-men",
+      "name": "212 VIP Men",
+      "category": "Hombre",
+      "family": "Por completar",
+      "notes": "Consulta sus características y disponibilidad por WhatsApp.",
+      "images": {
+        "cardPath": null,
+        "olfactoryPath": null
+      },
+      "presentations": [
+        {
+          "sizeMl": 50,
+          "unitPrice": 40000,
+          "active": true
+        },
+        {
+          "sizeMl": 30,
+          "unitPrice": 25000,
+          "active": true
+        }
+      ],
+      "published": false,
+      "active": true,
+      "sortOrder": 42
+    },
+    {
+      "id": "nitro-red",
+      "name": "Nitro Red",
+      "category": "Hombre",
+      "family": "Por completar",
+      "notes": "Consulta sus características y disponibilidad por WhatsApp.",
+      "images": {
+        "cardPath": null,
+        "olfactoryPath": null
+      },
+      "presentations": [
+        {
+          "sizeMl": 50,
+          "unitPrice": 40000,
+          "active": true
+        },
+        {
+          "sizeMl": 30,
+          "unitPrice": 25000,
+          "active": true
+        }
+      ],
+      "published": false,
+      "active": true,
+      "sortOrder": 43
+    },
+    {
+      "id": "bleu-de-chanel",
+      "name": "Bleu de Chanel",
+      "category": "Hombre",
+      "family": "Por completar",
+      "notes": "Consulta sus características y disponibilidad por WhatsApp.",
+      "images": {
+        "cardPath": null,
+        "olfactoryPath": null
+      },
+      "presentations": [
+        {
+          "sizeMl": 50,
+          "unitPrice": 40000,
+          "active": true
+        },
+        {
+          "sizeMl": 30,
+          "unitPrice": 25000,
+          "active": true
+        }
+      ],
+      "published": false,
+      "active": true,
+      "sortOrder": 44
+    },
+    {
+      "id": "eros-versace",
+      "name": "Eros Versace",
+      "category": "Hombre",
+      "family": "Por completar",
+      "notes": "Consulta sus características y disponibilidad por WhatsApp.",
+      "images": {
+        "cardPath": null,
+        "olfactoryPath": null
+      },
+      "presentations": [
+        {
+          "sizeMl": 50,
+          "unitPrice": 40000,
+          "active": true
+        },
+        {
+          "sizeMl": 30,
+          "unitPrice": 25000,
+          "active": true
+        }
+      ],
+      "published": false,
+      "active": true,
+      "sortOrder": 45
+    },
+    {
+      "id": "givenchy-pour-homme-blue-label",
+      "name": "Givenchy Pour Homme Blue Label",
+      "category": "Hombre",
+      "family": "Por completar",
+      "notes": "Consulta sus características y disponibilidad por WhatsApp.",
+      "images": {
+        "cardPath": null,
+        "olfactoryPath": null
+      },
+      "presentations": [
+        {
+          "sizeMl": 50,
+          "unitPrice": 40000,
+          "active": true
+        },
+        {
+          "sizeMl": 30,
+          "unitPrice": 25000,
+          "active": true
+        }
+      ],
+      "published": false,
+      "active": true,
+      "sortOrder": 46
+    },
+    {
+      "id": "erba-pura",
+      "name": "Erba Pura",
+      "category": "Unisex",
+      "family": "Por completar",
+      "notes": "Consulta sus características y disponibilidad por WhatsApp.",
+      "images": {
+        "cardPath": null,
+        "olfactoryPath": null
+      },
+      "presentations": [
+        {
+          "sizeMl": 50,
+          "unitPrice": 40000,
+          "active": true
+        },
+        {
+          "sizeMl": 30,
+          "unitPrice": 25000,
+          "active": true
+        }
+      ],
+      "published": false,
+      "active": true,
+      "sortOrder": 47
+    },
+    {
+      "id": "odyssey-aqua",
+      "name": "Odyssey Aqua",
+      "category": "Hombre",
+      "family": "Por completar",
+      "notes": "Consulta sus características y disponibilidad por WhatsApp.",
+      "images": {
+        "cardPath": null,
+        "olfactoryPath": null
+      },
+      "presentations": [
+        {
+          "sizeMl": 50,
+          "unitPrice": 40000,
+          "active": true
+        },
+        {
+          "sizeMl": 30,
+          "unitPrice": 25000,
+          "active": true
+        }
+      ],
+      "published": false,
+      "active": true,
+      "sortOrder": 48
+    },
+    {
+      "id": "acqua-di-gio",
+      "name": "Acqua di Gio",
+      "category": "Hombre",
+      "family": "Por completar",
+      "notes": "Consulta sus características y disponibilidad por WhatsApp.",
+      "images": {
+        "cardPath": null,
+        "olfactoryPath": null
+      },
+      "presentations": [
+        {
+          "sizeMl": 50,
+          "unitPrice": 40000,
+          "active": true
+        },
+        {
+          "sizeMl": 30,
+          "unitPrice": 25000,
+          "active": true
+        }
+      ],
+      "published": false,
+      "active": true,
+      "sortOrder": 49
+    },
+    {
+      "id": "bvlgari-man-in-black",
+      "name": "Bvlgari Man in Black",
+      "category": "Hombre",
+      "family": "Por completar",
+      "notes": "Consulta sus características y disponibilidad por WhatsApp.",
+      "images": {
+        "cardPath": null,
+        "olfactoryPath": null
+      },
+      "presentations": [
+        {
+          "sizeMl": 50,
+          "unitPrice": 40000,
+          "active": true
+        },
+        {
+          "sizeMl": 30,
+          "unitPrice": 25000,
+          "active": true
+        }
+      ],
+      "published": false,
+      "active": true,
+      "sortOrder": 50
+    },
+    {
+      "id": "1-million-rabanne",
+      "name": "1 Million Rabanne",
+      "category": "Hombre",
+      "family": "Por completar",
+      "notes": "Consulta sus características y disponibilidad por WhatsApp.",
+      "images": {
+        "cardPath": null,
+        "olfactoryPath": null
+      },
+      "presentations": [
+        {
+          "sizeMl": 50,
+          "unitPrice": 40000,
+          "active": true
+        },
+        {
+          "sizeMl": 30,
+          "unitPrice": 25000,
+          "active": true
+        }
+      ],
+      "published": false,
+      "active": true,
+      "sortOrder": 51
+    },
+    {
+      "id": "il-orgasme",
+      "name": "Il Orgasme",
+      "category": "Unisex",
+      "family": "Por completar",
+      "notes": "Consulta sus características y disponibilidad por WhatsApp.",
+      "images": {
+        "cardPath": null,
+        "olfactoryPath": null
+      },
+      "presentations": [
+        {
+          "sizeMl": 50,
+          "unitPrice": 40000,
+          "active": true
+        },
+        {
+          "sizeMl": 30,
+          "unitPrice": 25000,
+          "active": true
+        }
+      ],
+      "published": false,
+      "active": true,
+      "sortOrder": 52
+    },
+    {
+      "id": "berry-on-top",
+      "name": "Berry On Top",
+      "category": "Mujer",
+      "family": "Por completar",
+      "notes": "Consulta sus características y disponibilidad por WhatsApp.",
+      "images": {
+        "cardPath": null,
+        "olfactoryPath": null
+      },
+      "presentations": [
+        {
+          "sizeMl": 50,
+          "unitPrice": 40000,
+          "active": true
+        },
+        {
+          "sizeMl": 30,
+          "unitPrice": 25000,
+          "active": true
+        }
+      ],
+      "published": false,
+      "active": true,
+      "sortOrder": 53
+    },
+    {
+      "id": "club-de-nuit-woman",
+      "name": "Club de Nuit Woman",
+      "category": "Mujer",
+      "family": "Por completar",
+      "notes": "Consulta sus características y disponibilidad por WhatsApp.",
+      "images": {
+        "cardPath": null,
+        "olfactoryPath": null
+      },
+      "presentations": [
+        {
+          "sizeMl": 50,
+          "unitPrice": 40000,
+          "active": true
+        },
+        {
+          "sizeMl": 30,
+          "unitPrice": 25000,
+          "active": true
+        }
+      ],
+      "published": false,
+      "active": true,
+      "sortOrder": 54
+    },
+    {
+      "id": "thank-u-next",
+      "name": "Thank U, Next",
+      "category": "Mujer",
+      "family": "Por completar",
+      "notes": "Consulta sus características y disponibilidad por WhatsApp.",
+      "images": {
+        "cardPath": null,
+        "olfactoryPath": null
+      },
+      "presentations": [
+        {
+          "sizeMl": 50,
+          "unitPrice": 40000,
+          "active": true
+        },
+        {
+          "sizeMl": 30,
+          "unitPrice": 25000,
+          "active": true
+        }
+      ],
+      "published": false,
+      "active": true,
+      "sortOrder": 55
+    },
+    {
+      "id": "black-xs",
+      "name": "Black XS",
+      "category": "Hombre",
+      "family": "Por completar",
+      "notes": "Consulta sus características y disponibilidad por WhatsApp.",
+      "images": {
+        "cardPath": null,
+        "olfactoryPath": null
+      },
+      "presentations": [
+        {
+          "sizeMl": 50,
+          "unitPrice": 40000,
+          "active": true
+        },
+        {
+          "sizeMl": 30,
+          "unitPrice": 25000,
+          "active": true
+        }
+      ],
+      "published": false,
+      "active": true,
+      "sortOrder": 56
+    },
+    {
+      "id": "scandal-pour-homme",
+      "name": "Scandal Pour Homme",
+      "category": "Hombre",
+      "family": "Por completar",
+      "notes": "Consulta sus características y disponibilidad por WhatsApp.",
+      "images": {
+        "cardPath": null,
+        "olfactoryPath": null
+      },
+      "presentations": [
+        {
+          "sizeMl": 50,
+          "unitPrice": 40000,
+          "active": true
+        },
+        {
+          "sizeMl": 30,
+          "unitPrice": 25000,
+          "active": true
+        }
+      ],
+      "published": false,
+      "active": true,
+      "sortOrder": 57
+    },
+    {
+      "id": "1-million-lucky",
+      "name": "1 Million Lucky",
+      "category": "Hombre",
+      "family": "Por completar",
+      "notes": "Consulta sus características y disponibilidad por WhatsApp.",
+      "images": {
+        "cardPath": null,
+        "olfactoryPath": null
+      },
+      "presentations": [
+        {
+          "sizeMl": 50,
+          "unitPrice": 40000,
+          "active": true
+        },
+        {
+          "sizeMl": 30,
+          "unitPrice": 25000,
+          "active": true
+        }
+      ],
+      "published": false,
+      "active": true,
+      "sortOrder": 58
+    },
+    {
+      "id": "invictus",
+      "name": "Invictus",
+      "category": "Hombre",
+      "family": "Por completar",
+      "notes": "Consulta sus características y disponibilidad por WhatsApp.",
+      "images": {
+        "cardPath": null,
+        "olfactoryPath": null
+      },
+      "presentations": [
+        {
+          "sizeMl": 50,
+          "unitPrice": 40000,
+          "active": true
+        },
+        {
+          "sizeMl": 30,
+          "unitPrice": 25000,
+          "active": true
+        }
+      ],
+      "published": false,
+      "active": true,
+      "sortOrder": 59
+    },
+    {
+      "id": "l-immensite",
+      "name": "L’Immensité",
+      "category": "Hombre",
+      "family": "Por completar",
+      "notes": "Consulta sus características y disponibilidad por WhatsApp.",
+      "images": {
+        "cardPath": null,
+        "olfactoryPath": null
+      },
+      "presentations": [
+        {
+          "sizeMl": 50,
+          "unitPrice": 40000,
+          "active": true
+        },
+        {
+          "sizeMl": 30,
+          "unitPrice": 25000,
+          "active": true
+        }
+      ],
+      "published": false,
+      "active": true,
+      "sortOrder": 60
+    },
+    {
+      "id": "odyssey-marshmallow",
+      "name": "Odyssey Marshmallow",
+      "category": "Unisex",
+      "family": "Por completar",
+      "notes": "Consulta sus características y disponibilidad por WhatsApp.",
+      "images": {
+        "cardPath": null,
+        "olfactoryPath": null
+      },
+      "presentations": [
+        {
+          "sizeMl": 50,
+          "unitPrice": 40000,
+          "active": true
+        },
+        {
+          "sizeMl": 30,
+          "unitPrice": 25000,
+          "active": true
+        }
+      ],
+      "published": false,
+      "active": true,
+      "sortOrder": 61
+    },
+    {
+      "id": "coco-mademoiselle",
+      "name": "Coco Mademoiselle",
+      "category": "Mujer",
+      "family": "Por completar",
+      "notes": "Consulta sus características y disponibilidad por WhatsApp.",
+      "images": {
+        "cardPath": null,
+        "olfactoryPath": null
+      },
+      "presentations": [
+        {
+          "sizeMl": 50,
+          "unitPrice": 40000,
+          "active": true
+        },
+        {
+          "sizeMl": 30,
+          "unitPrice": 25000,
+          "active": true
+        }
+      ],
+      "published": false,
+      "active": true,
+      "sortOrder": 62
+    },
+    {
+      "id": "la-vie-est-belle",
+      "name": "La Vie Est Belle",
+      "category": "Mujer",
+      "family": "Por completar",
+      "notes": "Consulta sus características y disponibilidad por WhatsApp.",
+      "images": {
+        "cardPath": null,
+        "olfactoryPath": null
+      },
+      "presentations": [
+        {
+          "sizeMl": 50,
+          "unitPrice": 40000,
+          "active": true
+        },
+        {
+          "sizeMl": 30,
+          "unitPrice": 25000,
+          "active": true
+        }
+      ],
+      "published": false,
+      "active": true,
+      "sortOrder": 63
+    },
+    {
+      "id": "torino23",
+      "name": "Torino23",
+      "category": "Unisex",
+      "family": "Por completar",
+      "notes": "Consulta sus características y disponibilidad por WhatsApp.",
+      "images": {
+        "cardPath": null,
+        "olfactoryPath": null
+      },
+      "presentations": [
+        {
+          "sizeMl": 50,
+          "unitPrice": 40000,
+          "active": true
+        },
+        {
+          "sizeMl": 30,
+          "unitPrice": 25000,
+          "active": true
+        }
+      ],
+      "published": false,
+      "active": true,
+      "sortOrder": 64
+    },
+    {
+      "id": "roses-musk",
+      "name": "Roses Musk",
+      "category": "Mujer",
+      "family": "Por completar",
+      "notes": "Consulta sus características y disponibilidad por WhatsApp.",
+      "images": {
+        "cardPath": null,
+        "olfactoryPath": null
+      },
+      "presentations": [
+        {
+          "sizeMl": 50,
+          "unitPrice": 40000,
+          "active": true
+        },
+        {
+          "sizeMl": 30,
+          "unitPrice": 25000,
+          "active": true
+        }
+      ],
+      "published": false,
+      "active": true,
+      "sortOrder": 65
+    },
+    {
+      "id": "athar",
+      "name": "Athar",
+      "category": "Unisex",
+      "family": "Por completar",
+      "notes": "Consulta sus características y disponibilidad por WhatsApp.",
+      "images": {
+        "cardPath": null,
+        "olfactoryPath": null
+      },
+      "presentations": [
+        {
+          "sizeMl": 50,
+          "unitPrice": 40000,
+          "active": true
+        },
+        {
+          "sizeMl": 30,
+          "unitPrice": 25000,
+          "active": true
+        }
+      ],
+      "published": false,
+      "active": true,
+      "sortOrder": 66
+    },
+    {
+      "id": "fakhar-black",
+      "name": "Fakhar Black",
+      "category": "Hombre",
+      "family": "Por completar",
+      "notes": "Consulta sus características y disponibilidad por WhatsApp.",
+      "images": {
+        "cardPath": null,
+        "olfactoryPath": null
+      },
+      "presentations": [
+        {
+          "sizeMl": 50,
+          "unitPrice": 40000,
+          "active": true
+        },
+        {
+          "sizeMl": 30,
+          "unitPrice": 25000,
+          "active": true
+        }
+      ],
+      "published": false,
+      "active": true,
+      "sortOrder": 67
+    },
+    {
+      "id": "liquid-brun",
+      "name": "Liquid Brun",
+      "category": "Hombre",
+      "family": "Por completar",
+      "notes": "Consulta sus características y disponibilidad por WhatsApp.",
+      "images": {
+        "cardPath": null,
+        "olfactoryPath": null
+      },
+      "presentations": [
+        {
+          "sizeMl": 50,
+          "unitPrice": 40000,
+          "active": true
+        },
+        {
+          "sizeMl": 30,
+          "unitPrice": 25000,
+          "active": true
+        }
+      ],
+      "published": false,
+      "active": true,
+      "sortOrder": 68
+    },
+    {
+      "id": "jean-lowe-vibe",
+      "name": "Jean Lowe Vibe",
+      "category": "Unisex",
+      "family": "Por completar",
+      "notes": "Consulta sus características y disponibilidad por WhatsApp.",
+      "images": {
+        "cardPath": null,
+        "olfactoryPath": null
+      },
+      "presentations": [
+        {
+          "sizeMl": 50,
+          "unitPrice": 40000,
+          "active": true
+        },
+        {
+          "sizeMl": 30,
+          "unitPrice": 25000,
+          "active": true
+        }
+      ],
+      "published": false,
+      "active": true,
+      "sortOrder": 69
+    },
+    {
+      "id": "red-lacoste",
+      "name": "Red Lacoste",
+      "category": "Hombre",
+      "family": "Por completar",
+      "notes": "Consulta sus características y disponibilidad por WhatsApp.",
+      "images": {
+        "cardPath": null,
+        "olfactoryPath": null
+      },
+      "presentations": [
+        {
+          "sizeMl": 50,
+          "unitPrice": 40000,
+          "active": true
+        },
+        {
+          "sizeMl": 30,
+          "unitPrice": 25000,
+          "active": true
+        }
+      ],
+      "published": false,
+      "active": true,
+      "sortOrder": 70
+    },
+    {
+      "id": "amber-oud-dubai-night",
+      "name": "Amber Oud Dubai Night",
+      "category": "Unisex",
+      "family": "Por completar",
+      "notes": "Consulta sus características y disponibilidad por WhatsApp.",
+      "images": {
+        "cardPath": null,
+        "olfactoryPath": null
+      },
+      "presentations": [
+        {
+          "sizeMl": 50,
+          "unitPrice": 40000,
+          "active": true
+        },
+        {
+          "sizeMl": 30,
+          "unitPrice": 25000,
+          "active": true
+        }
+      ],
+      "published": false,
+      "active": true,
+      "sortOrder": 71
+    },
+    {
+      "id": "212-carolina-herrera",
+      "name": "212 Carolina Herrera",
+      "category": "Mujer",
+      "family": "Por completar",
+      "notes": "Consulta sus características y disponibilidad por WhatsApp.",
+      "images": {
+        "cardPath": null,
+        "olfactoryPath": null
+      },
+      "presentations": [
+        {
+          "sizeMl": 50,
+          "unitPrice": 40000,
+          "active": true
+        },
+        {
+          "sizeMl": 30,
+          "unitPrice": 25000,
+          "active": true
+        }
+      ],
+      "published": false,
+      "active": true,
+      "sortOrder": 72
+    },
+    {
+      "id": "musamam-white-intense",
+      "name": "Musamam White Intense",
+      "category": "Unisex",
+      "family": "Por completar",
+      "notes": "Consulta sus características y disponibilidad por WhatsApp.",
+      "images": {
+        "cardPath": null,
+        "olfactoryPath": null
+      },
+      "presentations": [
+        {
+          "sizeMl": 50,
+          "unitPrice": 40000,
+          "active": true
+        },
+        {
+          "sizeMl": 30,
+          "unitPrice": 25000,
+          "active": true
+        }
+      ],
+      "published": false,
+      "active": true,
+      "sortOrder": 73
+    },
+    {
+      "id": "sceptre-malachite",
+      "name": "Sceptre Malachite",
+      "category": "Unisex",
+      "family": "Por completar",
+      "notes": "Consulta sus características y disponibilidad por WhatsApp.",
+      "images": {
+        "cardPath": null,
+        "olfactoryPath": null
+      },
+      "presentations": [
+        {
+          "sizeMl": 50,
+          "unitPrice": 40000,
+          "active": true
+        },
+        {
+          "sizeMl": 30,
+          "unitPrice": 25000,
+          "active": true
+        }
+      ],
+      "published": false,
+      "active": true,
+      "sortOrder": 74
+    },
+    {
+      "id": "chocolate-greedy",
+      "name": "Chocolate Greedy",
+      "category": "Unisex",
+      "family": "Por completar",
+      "notes": "Consulta sus características y disponibilidad por WhatsApp.",
+      "images": {
+        "cardPath": null,
+        "olfactoryPath": null
+      },
+      "presentations": [
+        {
+          "sizeMl": 50,
+          "unitPrice": 40000,
+          "active": true
+        },
+        {
+          "sizeMl": 30,
+          "unitPrice": 25000,
+          "active": true
+        }
+      ],
+      "published": false,
+      "active": true,
+      "sortOrder": 75
+    },
+    {
+      "id": "eclaire",
+      "name": "Éclaire",
+      "category": "Mujer",
+      "family": "Por completar",
+      "notes": "Consulta sus características y disponibilidad por WhatsApp.",
+      "images": {
+        "cardPath": null,
+        "olfactoryPath": null
+      },
+      "presentations": [
+        {
+          "sizeMl": 50,
+          "unitPrice": 40000,
+          "active": true
+        },
+        {
+          "sizeMl": 30,
+          "unitPrice": 25000,
+          "active": true
+        }
+      ],
+      "published": false,
+      "active": true,
+      "sortOrder": 76
+    },
+    {
+      "id": "bianco-latte",
+      "name": "Bianco Latte",
+      "category": "Unisex",
+      "family": "Por completar",
+      "notes": "Consulta sus características y disponibilidad por WhatsApp.",
+      "images": {
+        "cardPath": null,
+        "olfactoryPath": null
+      },
+      "presentations": [
+        {
+          "sizeMl": 50,
+          "unitPrice": 40000,
+          "active": true
+        },
+        {
+          "sizeMl": 30,
+          "unitPrice": 25000,
+          "active": true
+        }
+      ],
+      "published": false,
+      "active": true,
+      "sortOrder": 77
+    },
+    {
+      "id": "la-bomba",
+      "name": "La Bomba",
+      "category": "Mujer",
+      "family": "Por completar",
+      "notes": "Consulta sus características y disponibilidad por WhatsApp.",
+      "images": {
+        "cardPath": null,
+        "olfactoryPath": null
+      },
+      "presentations": [
+        {
+          "sizeMl": 50,
+          "unitPrice": 40000,
+          "active": true
+        },
+        {
+          "sizeMl": 30,
+          "unitPrice": 25000,
+          "active": true
+        }
+      ],
+      "published": false,
+      "active": true,
+      "sortOrder": 78
+    },
+    {
+      "id": "tobacco-vanille",
+      "name": "Tobacco Vanille",
+      "category": "Unisex",
+      "family": "Por completar",
+      "notes": "Consulta sus características y disponibilidad por WhatsApp.",
+      "images": {
+        "cardPath": null,
+        "olfactoryPath": null
+      },
+      "presentations": [
+        {
+          "sizeMl": 50,
+          "unitPrice": 40000,
+          "active": true
+        },
+        {
+          "sizeMl": 30,
+          "unitPrice": 25000,
+          "active": true
+        }
+      ],
+      "published": false,
+      "active": true,
+      "sortOrder": 79
+    },
+    {
+      "id": "l-eau-d-issey-pour-homme",
+      "name": "L’Eau d’Issey Pour Homme",
+      "category": "Hombre",
+      "family": "Por completar",
+      "notes": "Consulta sus características y disponibilidad por WhatsApp.",
+      "images": {
+        "cardPath": null,
+        "olfactoryPath": null
+      },
+      "presentations": [
+        {
+          "sizeMl": 50,
+          "unitPrice": 40000,
+          "active": true
+        },
+        {
+          "sizeMl": 30,
+          "unitPrice": 25000,
+          "active": true
+        }
+      ],
+      "published": false,
+      "active": true,
+      "sortOrder": 80
+    },
+    {
+      "id": "hawas-tropical",
+      "name": "Hawas Tropical",
+      "category": "Hombre",
+      "family": "Por completar",
+      "notes": "Consulta sus características y disponibilidad por WhatsApp.",
+      "images": {
+        "cardPath": null,
+        "olfactoryPath": null
+      },
+      "presentations": [
+        {
+          "sizeMl": 50,
+          "unitPrice": 40000,
+          "active": true
+        },
+        {
+          "sizeMl": 30,
+          "unitPrice": 25000,
+          "active": true
+        }
+      ],
+      "published": false,
+      "active": true,
+      "sortOrder": 81
+    },
+    {
+      "id": "nautica-voyage",
+      "name": "Nautica Voyage",
+      "category": "Hombre",
+      "family": "Por completar",
+      "notes": "Consulta sus características y disponibilidad por WhatsApp.",
+      "images": {
+        "cardPath": null,
+        "olfactoryPath": null
+      },
+      "presentations": [
+        {
+          "sizeMl": 50,
+          "unitPrice": 40000,
+          "active": true
+        },
+        {
+          "sizeMl": 30,
+          "unitPrice": 25000,
+          "active": true
+        }
+      ],
+      "published": false,
+      "active": true,
+      "sortOrder": 82
+    },
+    {
+      "id": "cloud-de-ariana-grande",
+      "name": "Cloud de Ariana Grande",
+      "category": "Mujer",
+      "family": "Por completar",
+      "notes": "Consulta sus características y disponibilidad por WhatsApp.",
+      "images": {
+        "cardPath": null,
+        "olfactoryPath": null
+      },
+      "presentations": [
+        {
+          "sizeMl": 50,
+          "unitPrice": 40000,
+          "active": true
+        },
+        {
+          "sizeMl": 30,
+          "unitPrice": 25000,
+          "active": true
+        }
+      ],
+      "published": false,
+      "active": true,
+      "sortOrder": 83
+    },
+    {
+      "id": "hombre-nomada",
+      "name": "Hombre Nómada",
+      "category": "Hombre",
+      "family": "Por completar",
+      "notes": "Consulta sus características y disponibilidad por WhatsApp.",
+      "images": {
+        "cardPath": null,
+        "olfactoryPath": null
+      },
+      "presentations": [
+        {
+          "sizeMl": 50,
+          "unitPrice": 40000,
+          "active": true
+        },
+        {
+          "sizeMl": 30,
+          "unitPrice": 25000,
+          "active": true
+        }
+      ],
+      "published": false,
+      "active": true,
+      "sortOrder": 84
+    },
+    {
+      "id": "althair",
+      "name": "Althaïr",
+      "category": "Hombre",
+      "family": "Por completar",
+      "notes": "Consulta sus características y disponibilidad por WhatsApp.",
+      "images": {
+        "cardPath": null,
+        "olfactoryPath": null
+      },
+      "presentations": [
+        {
+          "sizeMl": 50,
+          "unitPrice": 40000,
+          "active": true
+        },
+        {
+          "sizeMl": 30,
+          "unitPrice": 25000,
+          "active": true
+        }
+      ],
+      "published": false,
+      "active": true,
+      "sortOrder": 85
+    },
+    {
+      "id": "harrods-pure-universe",
+      "name": "Harrods Pure Universe",
+      "category": "Unisex",
+      "family": "Por completar",
+      "notes": "Consulta sus características y disponibilidad por WhatsApp.",
+      "images": {
+        "cardPath": null,
+        "olfactoryPath": null
+      },
+      "presentations": [
+        {
+          "sizeMl": 50,
+          "unitPrice": 40000,
+          "active": true
+        },
+        {
+          "sizeMl": 30,
+          "unitPrice": 25000,
+          "active": true
+        }
+      ],
+      "published": false,
+      "active": true,
+      "sortOrder": 86
+    },
+    {
+      "id": "creed-silver",
+      "name": "Creed Silver",
+      "category": "Hombre",
+      "family": "Por completar",
+      "notes": "Consulta sus características y disponibilidad por WhatsApp.",
+      "images": {
+        "cardPath": null,
+        "olfactoryPath": null
+      },
+      "presentations": [
+        {
+          "sizeMl": 50,
+          "unitPrice": 40000,
+          "active": true
+        },
+        {
+          "sizeMl": 30,
+          "unitPrice": 25000,
+          "active": true
+        }
+      ],
+      "published": false,
+      "active": true,
+      "sortOrder": 87
+    },
+    {
+      "id": "issey-miyake",
+      "name": "Issey Miyake",
+      "category": "Hombre",
+      "family": "Por completar",
+      "notes": "Consulta sus características y disponibilidad por WhatsApp.",
+      "images": {
+        "cardPath": null,
+        "olfactoryPath": null
+      },
+      "presentations": [
+        {
+          "sizeMl": 50,
+          "unitPrice": 40000,
+          "active": true
+        },
+        {
+          "sizeMl": 30,
+          "unitPrice": 25000,
+          "active": true
+        }
+      ],
+      "published": false,
+      "active": true,
+      "sortOrder": 88
+    },
+    {
+      "id": "intense-cafe-de-montale",
+      "name": "Intense Café de Montale",
+      "category": "Unisex",
+      "family": "Por completar",
+      "notes": "Consulta sus características y disponibilidad por WhatsApp.",
+      "images": {
+        "cardPath": null,
+        "olfactoryPath": null
+      },
+      "presentations": [
+        {
+          "sizeMl": 50,
+          "unitPrice": 40000,
+          "active": true
+        },
+        {
+          "sizeMl": 30,
+          "unitPrice": 25000,
+          "active": true
+        }
+      ],
+      "published": false,
+      "active": true,
+      "sortOrder": 89
+    },
+    {
+      "id": "teriaq-intense",
+      "name": "Teriaq Intense",
+      "category": "Unisex",
+      "family": "Por completar",
+      "notes": "Consulta sus características y disponibilidad por WhatsApp.",
+      "images": {
+        "cardPath": null,
+        "olfactoryPath": null
+      },
+      "presentations": [
+        {
+          "sizeMl": 50,
+          "unitPrice": 40000,
+          "active": true
+        },
+        {
+          "sizeMl": 30,
+          "unitPrice": 25000,
+          "active": true
+        }
+      ],
+      "published": false,
+      "active": true,
+      "sortOrder": 90
+    },
+    {
+      "id": "vulcan-feu",
+      "name": "Vulcan Feu",
+      "category": "Unisex",
+      "family": "Por completar",
+      "notes": "Consulta sus características y disponibilidad por WhatsApp.",
+      "images": {
+        "cardPath": null,
+        "olfactoryPath": null
+      },
+      "presentations": [
+        {
+          "sizeMl": 50,
+          "unitPrice": 40000,
+          "active": true
+        },
+        {
+          "sizeMl": 30,
+          "unitPrice": 25000,
+          "active": true
+        }
+      ],
+      "published": false,
+      "active": true,
+      "sortOrder": 91
+    },
+    {
+      "id": "miss-dior",
+      "name": "Miss Dior",
+      "category": "Mujer",
+      "family": "Por completar",
+      "notes": "Consulta sus características y disponibilidad por WhatsApp.",
+      "images": {
+        "cardPath": null,
+        "olfactoryPath": null
+      },
+      "presentations": [
+        {
+          "sizeMl": 50,
+          "unitPrice": 40000,
+          "active": true
+        },
+        {
+          "sizeMl": 30,
+          "unitPrice": 25000,
+          "active": true
+        }
+      ],
+      "published": false,
+      "active": true,
+      "sortOrder": 92
+    },
+    {
+      "id": "good-girl-de-carolina-herrera",
+      "name": "Good Girl de Carolina Herrera",
+      "category": "Mujer",
+      "family": "Por completar",
+      "notes": "Consulta sus características y disponibilidad por WhatsApp.",
+      "images": {
+        "cardPath": "assets/cards/good-girl.jpg",
+        "olfactoryPath": "assets/olfactory/p11-xref908.jpg"
+      },
+      "presentations": [
+        {
+          "sizeMl": 50,
+          "unitPrice": 40000,
+          "active": true
+        },
+        {
+          "sizeMl": 30,
+          "unitPrice": 25000,
+          "active": true
+        }
+      ],
+      "published": false,
+      "active": true,
+      "sortOrder": 93
+    },
+    {
+      "id": "bvlgari-rain-essence",
+      "name": "Bvlgari Rain Essence",
+      "category": "Hombre",
+      "family": "Por completar",
+      "notes": "Consulta sus características y disponibilidad por WhatsApp.",
+      "images": {
+        "cardPath": null,
+        "olfactoryPath": null
+      },
+      "presentations": [
+        {
+          "sizeMl": 50,
+          "unitPrice": 40000,
+          "active": true
+        },
+        {
+          "sizeMl": 30,
+          "unitPrice": 25000,
+          "active": true
+        }
+      ],
+      "published": false,
+      "active": true,
+      "sortOrder": 94
+    },
+    {
+      "id": "maravilla-prestige",
+      "name": "Maravilla Prestige",
+      "category": "Unisex",
+      "family": "Por completar",
+      "notes": "Consulta sus características y disponibilidad por WhatsApp.",
+      "images": {
+        "cardPath": null,
+        "olfactoryPath": null
+      },
+      "presentations": [
+        {
+          "sizeMl": 50,
+          "unitPrice": 40000,
+          "active": true
+        },
+        {
+          "sizeMl": 30,
+          "unitPrice": 25000,
+          "active": true
+        }
+      ],
+      "published": false,
+      "active": true,
+      "sortOrder": 95
+    }
+  ]
+}
