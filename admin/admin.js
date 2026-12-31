@@ -1,6 +1,6 @@
 import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
 import { getAuth, signInWithEmailAndPassword, sendPasswordResetEmail, onAuthStateChanged, signOut } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js";
-import { getFirestore, doc, getDoc, getDocs, collection, setDoc, serverTimestamp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
+import { getFirestore, doc, getDoc, getDocs, collection, setDoc, serverTimestamp, runTransaction } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
 
 const firebaseConfig = {
   apiKey: "AIzaSyAoWpRtGnUautyYCG2eH-KjDfnqx8Edv0s",
@@ -96,6 +96,85 @@ async function toggleProduct(id) {
     catalogMessage("Estado actualizado."); await loadProducts();
   } catch(error) { catalogMessage("No se pudo actualizar: "+(error.code||error.message)); }
 }
+
+async function importCatalogSeed() {
+  const button = $("#import-catalog");
+  if (!currentStaff || !["owner", "admin"].includes(currentStaff.role)) {
+    catalogMessage("La importación inicial está reservada al propietario o administrador.");
+    return;
+  }
+  button.disabled = true;
+  button.textContent = "Revisando...";
+  try {
+    const response = await fetch("../data/catalog-seed.preview.json", { cache: "no-store" });
+    if (!response.ok) throw new Error("No se pudo cargar el archivo inicial del catálogo.");
+    const seed = await response.json();
+    if (seed.schemaVersion !== 1 || seed.status !== "PREVIEW_ONLY_NOT_IMPORTED" || !Array.isArray(seed.products) || seed.products.length !== 95) {
+      throw new Error("El archivo inicial no tiene la versión o cantidad esperada. No se hizo ningún cambio.");
+    }
+    const ids = seed.products.map(item => item.id);
+    if (ids.some(id => typeof id !== "string" || !id.trim()) || new Set(ids).size !== ids.length) {
+      throw new Error("El archivo contiene identificadores vacíos o repetidos. No se hizo ningún cambio.");
+    }
+    if (seed.products.some(item => !item.name || !["Hombre", "Mujer", "Unisex"].includes(item.category) || !Array.isArray(item.presentations))) {
+      throw new Error("Hay productos con información básica incompleta. No se hizo ningún cambio.");
+    }
+
+    const existingSnapshot = await getDocs(collection(db, "catalogProducts"));
+    const existingIds = new Set(existingSnapshot.docs.map(item => item.id));
+    const newItems = seed.products.filter(item => !existingIds.has(item.id));
+    const skippedCount = seed.products.length - newItems.length;
+    const missingCardCount = newItems.filter(item => !item.images?.cardPath).length;
+    const missingOlfactoryCount = newItems.filter(item => !item.images?.olfactoryPath).length;
+
+    if (!newItems.length) {
+      catalogMessage("No hay productos nuevos para importar: las 95 referencias ya existen. No se modificó ningún producto.");
+      return;
+    }
+
+    const approved = confirm(
+      "IMPORTACIÓN SEGURA DEL CATÁLOGO\n\n" +
+      "Referencias nuevas que se crearán: " + newItems.length + "\n" +
+      "Referencias que ya existen y se omitirán: " + skippedCount + "\n" +
+      "Nuevas sin imagen de producto: " + missingCardCount + "\n" +
+      "Nuevas sin ficha olfativa: " + missingOlfactoryCount + "\n\n" +
+      "Todos los productos nuevos quedarán como BORRADOR (sin publicar). " +
+      "Los productos existentes no se reemplazarán ni modificarán. " +
+      "¿Deseas continuar?"
+    );
+    if (!approved) {
+      catalogMessage("Importación cancelada. No se hizo ningún cambio.");
+      return;
+    }
+
+    const result = await runTransaction(db, async transaction => {
+      const refs = seed.products.map(item => doc(db, "catalogProducts", item.id));
+      const snapshots = await Promise.all(refs.map(ref => transaction.get(ref)));
+      const missing = seed.products.filter((item, index) => !snapshots[index].exists());
+      for (const item of missing) {
+        const { id, ...data } = item;
+        transaction.set(doc(db, "catalogProducts", id), {
+          ...data,
+          published: false,
+          active: true,
+          createdAt: serverTimestamp(),
+          updatedAt: serverTimestamp()
+        });
+      }
+      return { created: missing.length, skipped: seed.products.length - missing.length };
+    });
+
+    catalogMessage("Importación terminada: " + result.created + " productos creados como borradores; " + result.skipped + " existentes protegidos. Ningún producto fue publicado.");
+    await loadProducts();
+  } catch (error) {
+    catalogMessage("No se completó la importación: " + (error.code || error.message || "error desconocido") + ". Si aparece permission-denied, primero hay que revisar las reglas de Firestore. No se modificaron productos existentes.");
+  } finally {
+    button.disabled = false;
+    button.textContent = "Importar catálogo inicial";
+  }
+}
+
+$("#import-catalog").addEventListener("click", importCatalogSeed);
 $("#product-form").addEventListener("submit",async event=>{
   event.preventDefault();
   if(!currentStaff || !canManageCatalog(currentStaff.role)) { catalogMessage("Tu cuenta no tiene permiso para administrar el catálogo."); return; }
