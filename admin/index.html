@@ -48,7 +48,7 @@
       <section id="catalog-view" hidden>
         <div class="section-top"><div><p class="eyebrow">GESTIÓN DE PRODUCTOS</p><h2>Catálogo</h2></div><button id="back-home" class="small-button secondary" type="button">Volver al panel</button></div>
         <p class="muted">Los cambios se guardan en Firestore. Los productos nuevos quedan sin publicar para evitar que aparezcan en la tienda antes de revisarlos.</p>
-        <div class="catalog-toolbar"><input id="catalog-search" type="search" placeholder="Buscar perfume..." aria-label="Buscar perfume"><button id="new-product" class="small-button" type="button">+ Nuevo producto</button></div>
+        <div class="catalog-toolbar"><input id="catalog-search" type="search" placeholder="Buscar perfume..." aria-label="Buscar perfume"><button id="new-product" class="small-button" type="button">+ Nuevo producto</button><button id="import-catalog" class="small-button secondary" type="button" hidden>Importar catálogo inicial</button></div><p class="form-hint">La importación crea únicamente referencias que todavía no existen y las deja como borradores. Nunca reemplaza productos existentes.</p>
         <p id="catalog-status" class="status" role="status" aria-live="polite"></p>
         <div id="product-list" class="product-list"><p class="muted">Cargando catálogo...</p></div>
         <section id="product-editor" class="editor" hidden>
