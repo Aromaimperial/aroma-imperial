@@ -107,6 +107,10 @@ $("#product-form").addEventListener("submit",async event=>{
   if(!presentations.length) { catalogMessage("Selecciona al menos una presentación."); return; }
   if(presentations.some(p=>!Number.isFinite(p.unitPrice)||p.unitPrice<0)) { catalogMessage("Revisa los precios de las presentaciones."); return; }
   const existing=products.find(p=>p.id===id);
+  if(!editingId && existing) {
+    catalogMessage("Ya existe una referencia con ese nombre o identificador. Busca el producto en la lista y edítalo para evitar reemplazarlo.");
+    return;
+  }
   const payload={
     name,category:$("#product-category").value,family:$("#product-family").value.trim()||"Por completar",
     notes:$("#product-notes").value.trim(),
