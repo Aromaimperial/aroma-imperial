@@ -25,7 +25,7 @@ No guardar aquí costo, proveedor, margen, compras ni datos personales.
 Colección `publicSettings/pricing`:
 - `currency`: `COP`.
 - `unitPrices`: mapa: `50: 40000`, `30: 25000`.
-- `promotions50`: mapa de cantidades 1 a 6 con total: 40000, 70000, 100000, 130000, 160000, 190000.
+- `promotions50`: mapa de cantidades 1 a 6 con total: 40000, 70000, 100000, 130000, 160000, 200000.
 - `promotions30`: mapa con 1:25000, 2:50000, 3:60000.
 - `updatedAt`: timestamp.
 
