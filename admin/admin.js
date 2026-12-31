@@ -121,7 +121,7 @@ $("#product-form").addEventListener("submit",async event=>{
   if(!existing) payload.createdAt=serverTimestamp();
   const save=$("#save-product"); save.disabled=true; save.textContent="Guardando...";
   try {
-    await setDoc(doc(db,"catalogProducts",id),payload,{merge:false});
+    await setDoc(doc(db,"catalogProducts",id),payload,{merge:true});
     catalogMessage("Producto guardado en Firestore."); closeEditor(); await loadProducts();
   } catch(error) { catalogMessage("No se pudo guardar: "+(error.code||error.message||"error desconocido")+"."); }
   finally { save.disabled=false; save.textContent="Guardar producto"; }
