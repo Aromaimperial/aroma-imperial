@@ -20,6 +20,15 @@ service cloud.firestore {
       allow get, list: if (resource.data.published == true && resource.data.active == true) || activeStaff();
       allow create, update, delete: if canManageCatalog();
     }
+    match /publicSettings/{settingId} {
+      allow get, list: if resource.data.published == true || activeStaff();
+      allow create, update, delete: if isOwnerOrAdmin();
+    }
+    match /publicAvailability/{availabilityId} {
+      allow get, list: if resource.data.available == true || activeStaff();
+      allow create, update, delete: if false;
+    }
+
     match /catalogCategories/{categoryId} {
       allow get, list: if resource.data.published == true || activeStaff();
       allow create, update, delete: if canManageCatalog();
